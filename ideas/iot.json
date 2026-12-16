@@ -1,0 +1,430 @@
+{
+  "category": "IoT",
+  "ideas": [
+    {
+      "id": "idea-root-signal",
+      "title": "Root Signal",
+      "problem": "Planters dry out unnoticed.",
+      "outcome": "A soil moisture indicator with trend history.",
+      "skills": [
+        "Arduino",
+        "Gardening"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Simulate dry and damp readings.",
+        "Map values to a display.",
+        "Check a watering cycle."
+      ]
+    },
+    {
+      "id": "idea-window-whisper",
+      "title": "Window Whisper",
+      "problem": "Studios forget open windows.",
+      "outcome": "A magnetic window status dashboard.",
+      "skills": [
+        "MQTT",
+        "Interface design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Model three window sensors.",
+        "Relay open and closed states.",
+        "Flag stale readings."
+      ]
+    },
+    {
+      "id": "idea-quiet-corner-lamp",
+      "title": "Quiet Corner Lamp",
+      "problem": "Shared rooms get noisy gradually.",
+      "outcome": "A sound-level light without recording audio.",
+      "skills": [
+        "Microcontrollers",
+        "Visual design"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Simulate ambient noise levels.",
+        "Smooth brief sound peaks.",
+        "Tune the lamp response."
+      ]
+    },
+    {
+      "id": "idea-bin-beacon",
+      "title": "Bin Beacon",
+      "problem": "Collectors visit empty bins.",
+      "outcome": "A fill-level route priority board.",
+      "skills": [
+        "Distance sensing",
+        "Logistics"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Calibrate mock container depths.",
+        "Stream fullness percentages.",
+        "Sort bins by urgency."
+      ]
+    },
+    {
+      "id": "idea-clay-drying-diary",
+      "title": "Clay Drying Diary",
+      "problem": "Ceramic pieces dry unevenly.",
+      "outcome": "A shelf humidity recorder with comparison charts.",
+      "skills": [
+        "ESP32",
+        "Ceramics"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Map drying shelf locations.",
+        "Collect paired humidity streams.",
+        "Compare drying conditions."
+      ]
+    },
+    {
+      "id": "idea-postbox-ping",
+      "title": "Postbox Ping",
+      "problem": "Residents check empty mailboxes.",
+      "outcome": "A mailbox flag triggered by a flap sensor.",
+      "skills": [
+        "Arduino",
+        "Product design"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Model a flap switch.",
+        "Latch a delivery indicator.",
+        "Reset after collection."
+      ]
+    },
+    {
+      "id": "idea-icebox-atlas",
+      "title": "Icebox Atlas",
+      "problem": "Fridge shelves vary in temperature.",
+      "outcome": "A multi-zone temperature map.",
+      "skills": [
+        "Sensor networks",
+        "Visualization"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Define shelf sampling points.",
+        "Synchronize simulated probes.",
+        "Plot temperature differences."
+      ]
+    },
+    {
+      "id": "idea-desk-daylight",
+      "title": "Desk Daylight",
+      "problem": "Workspaces have uneven lighting.",
+      "outcome": "A desk brightness survey device.",
+      "skills": [
+        "MicroPython",
+        "Field testing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Define desk sampling positions.",
+        "Capture light readings.",
+        "Draw a brightness map."
+      ]
+    },
+    {
+      "id": "idea-spin-cycle-notice",
+      "title": "Spin Cycle Notice",
+      "problem": "Laundry sits in finished machines.",
+      "outcome": "A vibration-based cycle completion notifier.",
+      "skills": [
+        "Signal processing",
+        "Testing"
+      ],
+      "hours": 19,
+      "level": "Advanced",
+      "steps": [
+        "Simulate spin patterns.",
+        "Detect sustained idle periods.",
+        "Exclude pauses between spins."
+      ]
+    },
+    {
+      "id": "idea-rain-barrel-gauge",
+      "title": "Rain Barrel Gauge",
+      "problem": "Water reserves are hard to estimate.",
+      "outcome": "A tank volume display with usage history.",
+      "skills": [
+        "Arduino",
+        "Measurement"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Measure a model barrel.",
+        "Convert depth to volume.",
+        "Compare estimates against known fills."
+      ]
+    },
+    {
+      "id": "idea-gallery-touch-counter",
+      "title": "Gallery Touch Counter",
+      "problem": "Exhibit teams lack interaction counts.",
+      "outcome": "A pressure-pad exhibit use counter.",
+      "skills": [
+        "Microcontrollers",
+        "Exhibit design"
+      ],
+      "hours": 9,
+      "level": "Intermediate",
+      "steps": [
+        "Prototype a virtual pressure pad.",
+        "Debounce quick taps.",
+        "Summarize hourly interactions."
+      ]
+    },
+    {
+      "id": "idea-grow-light-ledger",
+      "title": "Grow Light Ledger",
+      "problem": "Growers misjudge daily exposure.",
+      "outcome": "A cumulative plant light meter.",
+      "skills": [
+        "Python",
+        "Horticulture"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Define exposure units.",
+        "Integrate a simulated light stream.",
+        "Plot daily totals."
+      ]
+    },
+    {
+      "id": "idea-workshop-dust-diary",
+      "title": "Workshop Dust Diary",
+      "problem": "Craft rooms lack dust trends.",
+      "outcome": "A particulate sensor history with activity tags.",
+      "skills": [
+        "MQTT",
+        "Field research"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Create mock particulate traces.",
+        "Tag craft activities.",
+        "Compare peaks between sessions."
+      ]
+    },
+    {
+      "id": "idea-brew-scale",
+      "title": "Brew Scale",
+      "problem": "Hand pours vary between brews.",
+      "outcome": "A scale display with pour-rate curves.",
+      "skills": [
+        "Load cells",
+        "Coffee tasting"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Calibrate sample weights.",
+        "Derive flow from weight changes.",
+        "Overlay two brew profiles."
+      ]
+    },
+    {
+      "id": "idea-bicycle-wheel-lab",
+      "title": "Bicycle Wheel Lab",
+      "problem": "Wheel size skews distance readings.",
+      "outcome": "A model wheel rotation odometer.",
+      "skills": [
+        "Arduino",
+        "Prototyping"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Measure wheel circumference.",
+        "Count simulated rotations.",
+        "Validate a known distance."
+      ]
+    },
+    {
+      "id": "idea-fridge-door-minutes",
+      "title": "Fridge Door Minutes",
+      "problem": "Long openings waste cooling.",
+      "outcome": "A door duration counter with daily totals.",
+      "skills": [
+        "MicroPython",
+        "Data storytelling"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Define door events.",
+        "Accumulate open seconds.",
+        "Compare two daily routines."
+      ]
+    },
+    {
+      "id": "idea-solar-panel-tilt-lab",
+      "title": "Solar Panel Tilt Lab",
+      "problem": "Fixed panels miss peak light.",
+      "outcome": "A model angle comparison logger.",
+      "skills": [
+        "Sensors",
+        "Experiment design"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Set three model angles.",
+        "Record matched light samples.",
+        "Rank angles by total exposure."
+      ]
+    },
+    {
+      "id": "idea-shared-shelf-scale",
+      "title": "Shared Shelf Scale",
+      "problem": "Consumable supplies run out silently.",
+      "outcome": "A weight-based refill monitor.",
+      "skills": [
+        "MQTT",
+        "Inventory planning"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Weigh sample paper stacks.",
+        "Translate readings to sheet counts.",
+        "Test a refill alert."
+      ]
+    },
+    {
+      "id": "idea-birdbath-watch",
+      "title": "Birdbath Watch",
+      "problem": "Outdoor bowls evaporate quickly.",
+      "outcome": "A water level strip with a refill flag.",
+      "skills": [
+        "Arduino",
+        "Wildlife observation"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Mock three water depths.",
+        "Show low-level warnings.",
+        "Verify reset after rain."
+      ]
+    },
+    {
+      "id": "idea-package-journey",
+      "title": "Package Journey",
+      "problem": "Fragile boxes experience rough handling.",
+      "outcome": "A simulated parcel motion recorder.",
+      "skills": [
+        "Accelerometers",
+        "Packaging design"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Generate tilt and bump traces.",
+        "Segment movement events.",
+        "Produce a journey summary."
+      ]
+    },
+    {
+      "id": "idea-model-train-dispatch",
+      "title": "Model Train Dispatch",
+      "problem": "Toy trains lose station timing.",
+      "outcome": "A miniature arrival board driven by track sensors.",
+      "skills": [
+        "Event processing",
+        "Model making"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Place virtual station markers.",
+        "Estimate arrival from passing times.",
+        "Simulate an unscheduled stop."
+      ]
+    },
+    {
+      "id": "idea-music-step-tiles",
+      "title": "Music Step Tiles",
+      "problem": "Group installations need playful input.",
+      "outcome": "A network of floor pads triggering notes.",
+      "skills": [
+        "MIDI",
+        "Sound design"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Assign notes to virtual tiles.",
+        "Combine concurrent pressure events.",
+        "Perform a short group melody."
+      ]
+    },
+    {
+      "id": "idea-green-roof-wind-log",
+      "title": "Green Roof Wind Log",
+      "problem": "Rooftop planters face uneven gusts.",
+      "outcome": "A model anemometer with gust history.",
+      "skills": [
+        "MicroPython",
+        "Landscape design"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Generate rotation pulses.",
+        "Estimate peak wind intervals.",
+        "Compare two sensor positions."
+      ]
+    },
+    {
+      "id": "idea-pet-bowl-portions",
+      "title": "Pet Bowl Portions",
+      "problem": "Shared pet feeding gets confusing.",
+      "outcome": "A portion history from simulated bowl weight.",
+      "skills": [
+        "Signal processing",
+        "Pet care research"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Mock meal weight changes.",
+        "Separate refills from consumption.",
+        "Review a two-feeder day."
+      ]
+    },
+    {
+      "id": "idea-desk-knock-synth",
+      "title": "Desk Knock Synth",
+      "problem": "Found objects lack musical controls.",
+      "outcome": "A tap-sensitive tabletop drum instrument.",
+      "skills": [
+        "Piezo sensing",
+        "Music production"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Record tap intensity values.",
+        "Assign velocity-sensitive drum sounds.",
+        "Check rapid note response."
+      ]
+    }
+  ]
+}

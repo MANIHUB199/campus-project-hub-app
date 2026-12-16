@@ -1,0 +1,430 @@
+{
+  "category": "Web Apps",
+  "ideas": [
+    {
+      "id": "idea-split-shelf",
+      "title": "Split Shelf",
+      "problem": "Roommates buy groceries twice.",
+      "outcome": "A shared pantry with claimable shopping items.",
+      "skills": [
+        "React",
+        "Interaction design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "List ten shared staples.",
+        "Build claim and restock actions.",
+        "Simulate two shoppers claiming milk."
+      ]
+    },
+    {
+      "id": "idea-queue-window",
+      "title": "Queue Window",
+      "problem": "Walk-ins cannot predict waits.",
+      "outcome": "A virtual ticket board with wait estimates.",
+      "skills": [
+        "JavaScript",
+        "Service design"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Time a fictional service queue.",
+        "Calculate rolling wait times.",
+        "Replay a busy lunch rush."
+      ]
+    },
+    {
+      "id": "idea-patchwork-press",
+      "title": "Patchwork Press",
+      "problem": "Club news gets buried in chats.",
+      "outcome": "A collaborative newsletter with printable issues.",
+      "skills": [
+        "CSS",
+        "Editing"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Outline three recurring sections.",
+        "Create an article submission view.",
+        "Print a two-page issue."
+      ]
+    },
+    {
+      "id": "idea-parcel-pool",
+      "title": "Parcel Pool",
+      "problem": "Small orders incur steep delivery fees.",
+      "outcome": "A group order calculator with pickup slots.",
+      "skills": [
+        "React",
+        "Logistics"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Define a shipping split rule.",
+        "Build a shared order summary.",
+        "Recalculate after a cancellation."
+      ]
+    },
+    {
+      "id": "idea-venue-lens",
+      "title": "Venue Lens",
+      "problem": "Organizers overlook venue constraints.",
+      "outcome": "A side-by-side venue comparison sheet.",
+      "skills": [
+        "HTML",
+        "Research"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Collect five sample venue records.",
+        "Highlight missing requirements.",
+        "Compare two event scenarios."
+      ]
+    },
+    {
+      "id": "idea-borrow-bench",
+      "title": "Borrow Bench",
+      "problem": "Loaned tools go missing.",
+      "outcome": "A checkout ledger with return receipts.",
+      "skills": [
+        "SQL",
+        "Testing"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Assign unique tool labels.",
+        "Implement checkout and return.",
+        "Reject overlapping loans."
+      ]
+    },
+    {
+      "id": "idea-panel-planner",
+      "title": "Panel Planner",
+      "problem": "Comic artists lose scene order.",
+      "outcome": "A drag-and-drop storyboard with PDF export.",
+      "skills": [
+        "Canvas",
+        "Illustration"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Sketch a six-panel sequence.",
+        "Support movable captions and frames.",
+        "Export reordered pages."
+      ]
+    },
+    {
+      "id": "idea-clause-compass",
+      "title": "Clause Compass",
+      "problem": "Renters miss changes between drafts.",
+      "outcome": "A browser text comparison with linked revisions.",
+      "skills": [
+        "Text processing",
+        "UX writing"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Compose two mock agreements.",
+        "Align matching paragraphs.",
+        "Highlight moved and edited clauses."
+      ]
+    },
+    {
+      "id": "idea-recipe-relay",
+      "title": "Recipe Relay",
+      "problem": "Family recipes omit crucial steps.",
+      "outcome": "A versioned recipe book with cook feedback.",
+      "skills": [
+        "React",
+        "Food writing"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Document a family recipe.",
+        "Link edits to cooking notes.",
+        "Compare two attempts."
+      ]
+    },
+    {
+      "id": "idea-sound-booth-slots",
+      "title": "Sound Booth Slots",
+      "problem": "Bands double-book rehearsal time.",
+      "outcome": "A rehearsal calendar with setup buffers.",
+      "skills": [
+        "SQL",
+        "Scheduling"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Define gear setup durations.",
+        "Block conflicting reservations.",
+        "Test consecutive band bookings."
+      ]
+    },
+    {
+      "id": "idea-mosaic-wall",
+      "title": "Mosaic Wall",
+      "problem": "Remote celebrations feel impersonal.",
+      "outcome": "A printable collage of messages and drawings.",
+      "skills": [
+        "SVG",
+        "Graphic design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Choose three tile sizes.",
+        "Arrange greetings on a grid.",
+        "Export a poster."
+      ]
+    },
+    {
+      "id": "idea-shift-exchange",
+      "title": "Shift Exchange",
+      "problem": "Volunteers struggle to trade shifts.",
+      "outcome": "A swap board requiring mutual confirmation.",
+      "skills": [
+        "Node.js",
+        "Coordination"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Model shift ownership.",
+        "Require two approvals per swap.",
+        "Cancel a pending exchange."
+      ]
+    },
+    {
+      "id": "idea-plot-timeline",
+      "title": "Plot Timeline",
+      "problem": "Writers introduce continuity errors.",
+      "outcome": "A character timeline with impossible travel flags.",
+      "skills": [
+        "TypeScript",
+        "Story editing"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Draft a multi-city story.",
+        "Set minimum travel intervals.",
+        "Detect conflicting appearances."
+      ]
+    },
+    {
+      "id": "idea-baker-s-batch",
+      "title": "Baker’s Batch",
+      "problem": "Scaling dough recipes wastes flour.",
+      "outcome": "A baker’s percentage calculator with batch cards.",
+      "skills": [
+        "JavaScript",
+        "Recipe testing"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Weigh a sample formula.",
+        "Scale by target loaf count.",
+        "Verify ingredient totals."
+      ]
+    },
+    {
+      "id": "idea-sponsor-ledger",
+      "title": "Sponsor Ledger",
+      "problem": "Event perks fall through the cracks.",
+      "outcome": "A commitment tracker with proof uploads.",
+      "skills": [
+        "React",
+        "Event planning"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Define sponsorship packages.",
+        "Attach proof to commitments.",
+        "Export outstanding promises."
+      ]
+    },
+    {
+      "id": "idea-caption-cabinet",
+      "title": "Caption Cabinet",
+      "problem": "Exhibit labels drift across translations.",
+      "outcome": "A bilingual label editor with length warnings.",
+      "skills": [
+        "CSS",
+        "Translation"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Collect paired exhibit labels.",
+        "Preview fixed-width placards.",
+        "Flag overflow in both languages."
+      ]
+    },
+    {
+      "id": "idea-table-talk",
+      "title": "Table Talk",
+      "problem": "Group decisions favor loud voices.",
+      "outcome": "An anonymous ranked-choice decision room.",
+      "skills": [
+        "WebSockets",
+        "Facilitation"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Draft a menu ballot.",
+        "Implement simultaneous ranked voting.",
+        "Explain a tied result."
+      ]
+    },
+    {
+      "id": "idea-street-stage",
+      "title": "Street Stage",
+      "problem": "Performers struggle to coordinate cues.",
+      "outcome": "A synchronized browser cue sheet.",
+      "skills": [
+        "WebSockets",
+        "Stage management"
+      ],
+      "hours": 25,
+      "level": "Advanced",
+      "steps": [
+        "Map a short performance.",
+        "Broadcast scene changes.",
+        "Recover a late joining display."
+      ]
+    },
+    {
+      "id": "idea-color-invoice",
+      "title": "Color Invoice",
+      "problem": "Freelancers forget revision charges.",
+      "outcome": "An invoice builder with revision allowances.",
+      "skills": [
+        "JavaScript",
+        "Copywriting"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Define a sample rate card.",
+        "Separate included and extra revisions.",
+        "Print an itemized invoice."
+      ]
+    },
+    {
+      "id": "idea-garden-grid",
+      "title": "Garden Grid",
+      "problem": "Small plots get overcrowded.",
+      "outcome": "An interactive garden bed spacing plan.",
+      "skills": [
+        "SVG",
+        "Horticulture"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Record spacing for six herbs.",
+        "Place plants on a scaled bed.",
+        "Mark overlapping canopies."
+      ]
+    },
+    {
+      "id": "idea-proof-room",
+      "title": "Proof Room",
+      "problem": "Design feedback lacks context.",
+      "outcome": "An image review board with pinned remarks.",
+      "skills": [
+        "Canvas",
+        "Design critique"
+      ],
+      "hours": 21,
+      "level": "Advanced",
+      "steps": [
+        "Prepare two design revisions.",
+        "Pin comments to relative coordinates.",
+        "Verify pins after resizing."
+      ]
+    },
+    {
+      "id": "idea-route-receipt",
+      "title": "Route Receipt",
+      "problem": "Travelers lose booking references.",
+      "outcome": "An offline trip binder organized by day.",
+      "skills": [
+        "IndexedDB",
+        "Travel planning"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Invent a three-stop trip.",
+        "Group confirmations by local date.",
+        "Open the binder offline."
+      ]
+    },
+    {
+      "id": "idea-workshop-kit-list",
+      "title": "Workshop Kit List",
+      "problem": "Hosts forget supplies for large groups.",
+      "outcome": "A supply estimator with pack rounding.",
+      "skills": [
+        "HTML",
+        "Workshop planning"
+      ],
+      "hours": 5,
+      "level": "Beginner",
+      "steps": [
+        "List materials per participant.",
+        "Round quantities to retail packs.",
+        "Check a group of seventeen."
+      ]
+    },
+    {
+      "id": "idea-daylight-desk",
+      "title": "Daylight Desk",
+      "problem": "Remote peers misread time zones.",
+      "outcome": "A work-hour overlap strip across cities.",
+      "skills": [
+        "JavaScript",
+        "Visual design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Choose four time zones.",
+        "Intersect preferred hours.",
+        "Check a daylight-saving transition."
+      ]
+    },
+    {
+      "id": "idea-seat-sketch",
+      "title": "Seat Sketch",
+      "problem": "Hosts misplace reserved guests.",
+      "outcome": "A printable seating layout with group rules.",
+      "skills": [
+        "Algorithms",
+        "Event design"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Define table capacities.",
+        "Implement group placement constraints.",
+        "Resolve an oversized party."
+      ]
+    }
+  ]
+}

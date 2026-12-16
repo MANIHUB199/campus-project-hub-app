@@ -1,0 +1,430 @@
+{
+  "category": "Campus Life",
+  "ideas": [
+    {
+      "id": "idea-study-spot-finder",
+      "title": "Study Spot Finder",
+      "problem": "Students waste time finding quiet desks.",
+      "outcome": "A searchable campus study space directory.",
+      "skills": [
+        "React",
+        "Field research"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Rate six study spaces.",
+        "Filter by noise and outlets.",
+        "Test a late-evening search."
+      ]
+    },
+    {
+      "id": "idea-club-fair-compass",
+      "title": "Club Fair Compass",
+      "problem": "New students miss relevant clubs.",
+      "outcome": "A personalized fair itinerary with booth locations.",
+      "skills": [
+        "JavaScript",
+        "Event research"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Create fictional club profiles.",
+        "Match interests to booths.",
+        "Build a walkable shortlist."
+      ]
+    },
+    {
+      "id": "idea-dorm-kitchen-rota",
+      "title": "Dorm Kitchen Rota",
+      "problem": "Shared kitchens stay messy.",
+      "outcome": "A rotating cleanup board with task swaps.",
+      "skills": [
+        "HTML",
+        "Facilitation"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Split kitchen duties.",
+        "Assign a weekly rotation.",
+        "Handle one absence."
+      ]
+    },
+    {
+      "id": "idea-lab-bench-planner",
+      "title": "Lab Bench Planner",
+      "problem": "Lab sessions compete for equipment.",
+      "outcome": "A station allocation plan with equipment limits.",
+      "skills": [
+        "Optimization",
+        "Lab coordination"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Create station requirements.",
+        "Assign groups to available benches.",
+        "Simulate one closed station."
+      ]
+    },
+    {
+      "id": "idea-campus-lost-labels",
+      "title": "Campus Lost Labels",
+      "problem": "Lost items have vague descriptions.",
+      "outcome": "A claim matching board with hidden identifying details.",
+      "skills": [
+        "React",
+        "UX research"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Draft fictional lost item reports.",
+        "Match broad item features.",
+        "Compare private claim descriptions."
+      ]
+    },
+    {
+      "id": "idea-canteen-line-scout",
+      "title": "Canteen Line Scout",
+      "problem": "Lunch queues vary by counter.",
+      "outcome": "A crowd-reported wait board with expiry times.",
+      "skills": [
+        "JavaScript",
+        "Field testing"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Define counter wait bands.",
+        "Timestamp anonymous estimates.",
+        "Expire old reports."
+      ]
+    },
+    {
+      "id": "idea-student-press-pitchbook",
+      "title": "Student Press Pitchbook",
+      "problem": "Editors lose promising story pitches.",
+      "outcome": "An editorial pitch board with coverage gaps.",
+      "skills": [
+        "SQL",
+        "Journalism"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Write sample campus pitches.",
+        "Group by beat and status.",
+        "Flag uncovered topics."
+      ]
+    },
+    {
+      "id": "idea-roommate-rhythm",
+      "title": "Roommate Rhythm",
+      "problem": "Dorm routines clash at night.",
+      "outcome": "A shared quiet-hour agreement builder.",
+      "skills": [
+        "JavaScript",
+        "Facilitation"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Prepare mock household schedules.",
+        "Highlight conflicting routines.",
+        "Print a revised agreement."
+      ]
+    },
+    {
+      "id": "idea-final-show-floor",
+      "title": "Final Show Floor",
+      "problem": "Exhibitors compete for display space.",
+      "outcome": "A showcase layout with footprint constraints.",
+      "skills": [
+        "SVG",
+        "Exhibit planning"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Draw a scale floor plan.",
+        "Fit exhibits by footprint.",
+        "Check requested table widths."
+      ]
+    },
+    {
+      "id": "idea-group-project-pact",
+      "title": "Group Project Pact",
+      "problem": "Student teams start with unclear duties.",
+      "outcome": "A role agreement with decision and handoff rules.",
+      "skills": [
+        "HTML",
+        "Team facilitation"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "List project responsibilities.",
+        "Assign owners and backups.",
+        "Export a signed-off draft."
+      ]
+    },
+    {
+      "id": "idea-shuttle-seat-survey",
+      "title": "Shuttle Seat Survey",
+      "problem": "Campus buses leave riders behind.",
+      "outcome": "A capacity shortfall report by departure.",
+      "skills": [
+        "Python",
+        "Field research"
+      ],
+      "hours": 11,
+      "level": "Intermediate",
+      "steps": [
+        "Collect fictional boarding counts.",
+        "Calculate unserved demand.",
+        "Rank crowded departures."
+      ]
+    },
+    {
+      "id": "idea-office-hours-inbox",
+      "title": "Office Hours Inbox",
+      "problem": "Repeated questions consume drop-in time.",
+      "outcome": "A shared question queue with topic grouping.",
+      "skills": [
+        "React",
+        "Communication"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Draft common student questions.",
+        "Group related requests.",
+        "Mark addressed topics."
+      ]
+    },
+    {
+      "id": "idea-locker-lottery",
+      "title": "Locker Lottery",
+      "problem": "Scarce lockers go to early arrivals.",
+      "outcome": "A reproducible preference-based locker draw.",
+      "skills": [
+        "Algorithms",
+        "Policy research"
+      ],
+      "hours": 19,
+      "level": "Advanced",
+      "steps": [
+        "Model locker preferences.",
+        "Run a seeded allocation.",
+        "Audit tie resolution."
+      ]
+    },
+    {
+      "id": "idea-alumni-snapshot",
+      "title": "Alumni Snapshot",
+      "problem": "Students see narrow career options.",
+      "outcome": "An interactive gallery of fictional career paths.",
+      "skills": [
+        "JavaScript",
+        "Interview design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Write diverse alumni profiles.",
+        "Map career pivots.",
+        "Filter paths by transferable skills."
+      ]
+    },
+    {
+      "id": "idea-move-in-minute",
+      "title": "Move-In Minute",
+      "problem": "Dorm elevators jam on arrival day.",
+      "outcome": "A move-in arrival slot simulator.",
+      "skills": [
+        "Python",
+        "Logistics"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Estimate elevator trip durations.",
+        "Allocate arrivals by floor.",
+        "Compare peak congestion."
+      ]
+    },
+    {
+      "id": "idea-campus-soundwalk",
+      "title": "Campus Soundwalk",
+      "problem": "Students overlook campus landmarks.",
+      "outcome": "A self-guided campus audio tour.",
+      "skills": [
+        "Web audio",
+        "Storytelling"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Script five landmark stories.",
+        "Record short narrations.",
+        "Link stops into a walking tour."
+      ]
+    },
+    {
+      "id": "idea-society-treasury",
+      "title": "Society Treasury",
+      "problem": "Club members cannot trace dues.",
+      "outcome": "A transparent dues and expenditure statement.",
+      "skills": [
+        "Spreadsheets",
+        "Bookkeeping"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Create fictional club transactions.",
+        "Reconcile income and spending.",
+        "Print a member summary."
+      ]
+    },
+    {
+      "id": "idea-costume-closet",
+      "title": "Costume Closet",
+      "problem": "Theater groups remake existing costumes.",
+      "outcome": "A searchable costume archive with fit notes.",
+      "skills": [
+        "React",
+        "Costume design"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Photograph sample costume pieces.",
+        "Tag by era and measurements.",
+        "Assemble a cast lookbook."
+      ]
+    },
+    {
+      "id": "idea-noticeboard-expiry",
+      "title": "Noticeboard Expiry",
+      "problem": "Old flyers obscure current events.",
+      "outcome": "A digital noticeboard with automatic archiving.",
+      "skills": [
+        "JavaScript",
+        "Graphic design"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Draft six dated flyers.",
+        "Sort by remaining display time.",
+        "Verify archive transitions."
+      ]
+    },
+    {
+      "id": "idea-campus-quest-map",
+      "title": "Campus Quest Map",
+      "problem": "Newcomers overlook support offices.",
+      "outcome": "A self-paced campus discovery trail.",
+      "skills": [
+        "GIS",
+        "Orientation planning"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Choose five useful offices.",
+        "Write observation-based clues.",
+        "Test an unfamiliar route."
+      ]
+    },
+    {
+      "id": "idea-graduation-name-cards",
+      "title": "Graduation Name Cards",
+      "problem": "Announcers mispronounce names.",
+      "outcome": "A phonetic cue card maker with optional recordings.",
+      "skills": [
+        "Audio APIs",
+        "Language research"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Draft fictional name entries.",
+        "Pair pronunciation notes with clips.",
+        "Rehearse an announcement sequence."
+      ]
+    },
+    {
+      "id": "idea-project-expo-jury",
+      "title": "Project Expo Jury",
+      "problem": "Review panels face schedule conflicts.",
+      "outcome": "An expo visit scheduler with conflict checks.",
+      "skills": [
+        "Algorithms",
+        "Event coordination"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Model booths and panel availability.",
+        "Generate balanced visit routes.",
+        "Resolve a late withdrawal."
+      ]
+    },
+    {
+      "id": "idea-print-queue-split",
+      "title": "Print Queue Split",
+      "problem": "Students wait behind large print jobs.",
+      "outcome": "A campus print queue policy simulator.",
+      "skills": [
+        "Python",
+        "Operations research"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Model job sizes and arrivals.",
+        "Compare queue disciplines.",
+        "Measure small-job waiting time."
+      ]
+    },
+    {
+      "id": "idea-club-archive-capsule",
+      "title": "Club Archive Capsule",
+      "problem": "Outgoing officers lose institutional knowledge.",
+      "outcome": "A handover binder with annual checkpoints.",
+      "skills": [
+        "HTML",
+        "Documentation"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "List recurring club duties.",
+        "Attach sample templates and dates.",
+        "Run an officer handover."
+      ]
+    },
+    {
+      "id": "idea-meal-plan-balance",
+      "title": "Meal Plan Balance",
+      "problem": "Students run out of dining credits.",
+      "outcome": "A weekly dining credit pace calculator.",
+      "skills": [
+        "JavaScript",
+        "Budget planning"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Set a fictional semester allowance.",
+        "Track purchases against weekly targets.",
+        "Project the final balance."
+      ]
+    }
+  ]
+}

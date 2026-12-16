@@ -1,0 +1,430 @@
+{
+  "category": "UI/UX",
+  "ideas": [
+    {
+      "id": "idea-ticket-in-two-taps",
+      "title": "Ticket in Two Taps",
+      "problem": "Travelers struggle at ticket kiosks.",
+      "outcome": "A clickable transit purchase prototype.",
+      "skills": [
+        "Figma",
+        "Usability testing"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Trace a first-time purchase.",
+        "Prototype destination and payment screens.",
+        "Time three trial purchases."
+      ]
+    },
+    {
+      "id": "idea-undo-studio",
+      "title": "Undo Studio",
+      "problem": "Users fear deleting creative work.",
+      "outcome": "A recoverable deletion flow for a gallery.",
+      "skills": [
+        "Prototyping",
+        "UX writing"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "List accidental deletion scenarios.",
+        "Design undo and restore states.",
+        "Test recovery without hints."
+      ]
+    },
+    {
+      "id": "idea-calm-cart",
+      "title": "Calm Cart",
+      "problem": "Unexpected charges derail checkout.",
+      "outcome": "A transparent cart cost breakdown.",
+      "skills": [
+        "Figma",
+        "Content design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Audit fee disclosure points.",
+        "Prototype an expandable total.",
+        "Ask viewers to predict charges."
+      ]
+    },
+    {
+      "id": "idea-first-frame",
+      "title": "First Frame",
+      "problem": "New editors face a blank timeline.",
+      "outcome": "A guided first video import flow.",
+      "skills": [
+        "Wireframing",
+        "Interviewing"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Interview novice creators.",
+        "Sketch import and trimming states.",
+        "Observe a first export."
+      ]
+    },
+    {
+      "id": "idea-form-rescue",
+      "title": "Form Rescue",
+      "problem": "People lose long applications.",
+      "outcome": "A draft recovery and conflict prototype.",
+      "skills": [
+        "Interaction design",
+        "Research"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Map interruption points.",
+        "Prototype save and resume states.",
+        "Test competing versions."
+      ]
+    },
+    {
+      "id": "idea-kitchen-dial",
+      "title": "Kitchen Dial",
+      "problem": "Cooks miss tiny oven labels.",
+      "outcome": "A tactile kitchen timer interface model.",
+      "skills": [
+        "Industrial design",
+        "Testing"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Observe timer setting gestures.",
+        "Build a paper dial mockup.",
+        "Test common durations."
+      ]
+    },
+    {
+      "id": "idea-family-settings",
+      "title": "Family Settings",
+      "problem": "Shared tablets mix preferences.",
+      "outcome": "A household profile switching flow.",
+      "skills": [
+        "Prototyping",
+        "Information architecture"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Define three household personas.",
+        "Design visible profile boundaries.",
+        "Test switching during playback."
+      ]
+    },
+    {
+      "id": "idea-museum-mini-guide",
+      "title": "Museum Mini Guide",
+      "problem": "Exhibit maps overwhelm visitors.",
+      "outcome": "A pocket-sized exhibit navigation system.",
+      "skills": [
+        "Typography",
+        "Wayfinding"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Choose three visitor goals.",
+        "Prototype map and sign layouts.",
+        "Run a paper navigation trial."
+      ]
+    },
+    {
+      "id": "idea-return-path",
+      "title": "Return Path",
+      "problem": "Customers cannot track refunds.",
+      "outcome": "A returns status timeline prototype.",
+      "skills": [
+        "Figma",
+        "UX writing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Outline refund stages.",
+        "Draft status and delay messages.",
+        "Check comprehension of next steps."
+      ]
+    },
+    {
+      "id": "idea-threaded-decisions",
+      "title": "Threaded Decisions",
+      "problem": "Chat decisions lack a clear owner.",
+      "outcome": "A decision summary component for group chats.",
+      "skills": [
+        "Product design",
+        "Facilitation"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Study sample decision threads.",
+        "Design owner and deadline fields.",
+        "Test handoff clarity."
+      ]
+    },
+    {
+      "id": "idea-first-pay-stub",
+      "title": "First Pay Stub",
+      "problem": "New workers struggle with payroll terms.",
+      "outcome": "An annotated fictional payslip interface.",
+      "skills": [
+        "Content design",
+        "Research"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Identify confusing labels.",
+        "Write contextual explanations.",
+        "Test a sample payslip walkthrough."
+      ]
+    },
+    {
+      "id": "idea-garden-controls",
+      "title": "Garden Controls",
+      "problem": "Greenhouse dashboards hide exceptions.",
+      "outcome": "A responsive control panel component kit.",
+      "skills": [
+        "Figma",
+        "Data visualization"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Define device status variants.",
+        "Assemble desktop and mobile layouts.",
+        "Audit critical state visibility."
+      ]
+    },
+    {
+      "id": "idea-festival-wristband",
+      "title": "Festival Wristband",
+      "problem": "Visitors forget prepaid balances.",
+      "outcome": "A top-up and spending history prototype.",
+      "skills": [
+        "Prototyping",
+        "Service design"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Map wristband touchpoints.",
+        "Design a balance confirmation screen.",
+        "Rehearse a failed top-up."
+      ]
+    },
+    {
+      "id": "idea-address-abroad",
+      "title": "Address Abroad",
+      "problem": "Forms reject international addresses.",
+      "outcome": "A flexible address entry pattern library.",
+      "skills": [
+        "HTML",
+        "Localization"
+      ],
+      "hours": 21,
+      "level": "Advanced",
+      "steps": [
+        "Compare four address formats.",
+        "Prototype conditional field layouts.",
+        "Test missing postal codes."
+      ]
+    },
+    {
+      "id": "idea-offline-note-states",
+      "title": "Offline Note States",
+      "problem": "Writers distrust offline saves.",
+      "outcome": "A sync status and merge interaction demo.",
+      "skills": [
+        "Figma",
+        "UX writing"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Document disconnected editing states.",
+        "Design conflict resolution choices.",
+        "Observe a merge rehearsal."
+      ]
+    },
+    {
+      "id": "idea-small-batch-brand",
+      "title": "Small Batch Brand",
+      "problem": "Local makers lack consistent storefronts.",
+      "outcome": "A reusable visual identity and shop kit.",
+      "skills": [
+        "Brand design",
+        "CSS"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Interview a fictional maker persona.",
+        "Define typography and spacing tokens.",
+        "Apply styles to three product views."
+      ]
+    },
+    {
+      "id": "idea-map-without-pins",
+      "title": "Map Without Pins",
+      "problem": "Dense map markers hide options.",
+      "outcome": "A zoom-aware location clustering prototype.",
+      "skills": [
+        "Cartography",
+        "Interaction design"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Plot thirty nearby destinations.",
+        "Design cluster expansion states.",
+        "Test finding one address."
+      ]
+    },
+    {
+      "id": "idea-pause-subscription",
+      "title": "Pause Subscription",
+      "problem": "Customers struggle to pause services.",
+      "outcome": "A pause and restart flow with clear dates.",
+      "skills": [
+        "Figma",
+        "Copywriting"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Map billing checkpoints.",
+        "Sketch a pause confirmation.",
+        "Test restart date recall."
+      ]
+    },
+    {
+      "id": "idea-one-hand-calendar",
+      "title": "One-Hand Calendar",
+      "problem": "Date ranges require awkward reaches.",
+      "outcome": "A thumb-friendly date range picker.",
+      "skills": [
+        "Prototyping",
+        "Ergonomics"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Map comfortable thumb zones.",
+        "Build range selection gestures.",
+        "Test cross-month selection."
+      ]
+    },
+    {
+      "id": "idea-consent-canvas",
+      "title": "Consent Canvas",
+      "problem": "People misunderstand photo permissions.",
+      "outcome": "A reusable photo consent choice panel.",
+      "skills": [
+        "Research",
+        "Content design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Define distinct sharing contexts.",
+        "Design reversible permission choices.",
+        "Check interpretation with peers."
+      ]
+    },
+    {
+      "id": "idea-empty-inbox-kit",
+      "title": "Empty Inbox Kit",
+      "problem": "Empty screens look like loading errors.",
+      "outcome": "A state library for a messaging app.",
+      "skills": [
+        "Illustration",
+        "UX writing"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "List inbox states.",
+        "Illustrate offline and empty screens.",
+        "Test state recognition."
+      ]
+    },
+    {
+      "id": "idea-night-standby",
+      "title": "Night Standby",
+      "problem": "Dark displays still glare at night.",
+      "outcome": "A low-glare bedside clock prototype.",
+      "skills": [
+        "Color design",
+        "CSS"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Choose night viewing conditions.",
+        "Design dim and bright modes.",
+        "Check digits from a distance."
+      ]
+    },
+    {
+      "id": "idea-beyond-five-stars",
+      "title": "Beyond Five Stars",
+      "problem": "Star ratings hide service context.",
+      "outcome": "A structured feedback interaction prototype.",
+      "skills": [
+        "Survey design",
+        "Prototyping"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Define useful feedback dimensions.",
+        "Design conditional follow-ups.",
+        "Compare detail with star ratings."
+      ]
+    },
+    {
+      "id": "idea-split-view-editor",
+      "title": "Split View Editor",
+      "problem": "Translators lose paragraph alignment.",
+      "outcome": "A bilingual editing workspace prototype.",
+      "skills": [
+        "Figma",
+        "Translation"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Collect uneven text pairs.",
+        "Prototype linked scrolling and annotations.",
+        "Test edits across long passages."
+      ]
+    },
+    {
+      "id": "idea-pickup-handoff",
+      "title": "Pickup Handoff",
+      "problem": "Takeaway orders go to wrong people.",
+      "outcome": "A pickup confirmation service blueprint.",
+      "skills": [
+        "Service design",
+        "Roleplay"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Map counter interactions.",
+        "Design matching order tokens.",
+        "Act out two similar orders."
+      ]
+    }
+  ]
+}

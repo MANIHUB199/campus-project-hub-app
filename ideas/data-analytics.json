@@ -1,0 +1,430 @@
+{
+  "category": "Data Analytics",
+  "ideas": [
+    {
+      "id": "idea-transit-pulse",
+      "title": "Transit Pulse",
+      "problem": "Bus delays cluster at certain stops.",
+      "outcome": "A stop-level delay heatmap.",
+      "skills": [
+        "SQL",
+        "Data visualization"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Mock scheduled and actual arrivals.",
+        "Compute median delays by stop.",
+        "Map peak bottlenecks."
+      ]
+    },
+    {
+      "id": "idea-cinema-seats",
+      "title": "Cinema Seats",
+      "problem": "Screenings leave rows empty.",
+      "outcome": "A seat occupancy report by showtime.",
+      "skills": [
+        "Spreadsheets",
+        "Visual design"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Draw a theater seating grid.",
+        "Aggregate fictional bookings.",
+        "Compare matinees with evenings."
+      ]
+    },
+    {
+      "id": "idea-rain-ledger",
+      "title": "Rain Ledger",
+      "problem": "Gardeners overlook dry spells.",
+      "outcome": "A rainfall calendar with drought streaks.",
+      "skills": [
+        "Python",
+        "Field research"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Log daily rain totals.",
+        "Compute consecutive dry days.",
+        "Mark missing observations."
+      ]
+    },
+    {
+      "id": "idea-market-basket-paths",
+      "title": "Market Basket Paths",
+      "problem": "Retail layouts separate paired items.",
+      "outcome": "A product co-purchase network.",
+      "skills": [
+        "SQL",
+        "Merchandising"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Create sample checkout baskets.",
+        "Calculate pair lift.",
+        "Recommend three shelf changes."
+      ]
+    },
+    {
+      "id": "idea-museum-drift",
+      "title": "Museum Drift",
+      "problem": "Visitors skip entire galleries.",
+      "outcome": "A gallery flow diagram with drop-off rates.",
+      "skills": [
+        "R",
+        "Exhibit design"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Model anonymous visitor paths.",
+        "Count room transitions.",
+        "Highlight skipped exhibits."
+      ]
+    },
+    {
+      "id": "idea-freight-footprint",
+      "title": "Freight Footprint",
+      "problem": "Shipping delays obscure supplier patterns.",
+      "outcome": "A lead-time variability scorecard.",
+      "skills": [
+        "SQL",
+        "Operations research"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Assemble mock delivery dates.",
+        "Compare lead-time distributions.",
+        "Identify unreliable routes."
+      ]
+    },
+    {
+      "id": "idea-podcast-drop-points",
+      "title": "Podcast Drop Points",
+      "problem": "Hosts lose listeners mid-episode.",
+      "outcome": "A retention plot annotated by segment.",
+      "skills": [
+        "Python",
+        "Audio editing"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Mark episode sections.",
+        "Overlay simulated listening exits.",
+        "Compare two opening formats."
+      ]
+    },
+    {
+      "id": "idea-library-long-tail",
+      "title": "Library Long Tail",
+      "problem": "Rare titles hide behind bestsellers.",
+      "outcome": "A circulation concentration report.",
+      "skills": [
+        "Spreadsheets",
+        "Library research"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Group book loans by title.",
+        "Calculate cumulative loan shares.",
+        "Plot the least borrowed genres."
+      ]
+    },
+    {
+      "id": "idea-rush-hour-rents",
+      "title": "Rush Hour Rents",
+      "problem": "Commute costs distort rent comparisons.",
+      "outcome": "A neighborhood cost explorer.",
+      "skills": [
+        "GIS",
+        "Housing research"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Invent rents and travel costs.",
+        "Estimate total monthly outlay.",
+        "Compare neighborhoods on a map."
+      ]
+    },
+    {
+      "id": "idea-stage-budget-variance",
+      "title": "Stage Budget Variance",
+      "problem": "Productions exceed scenery budgets.",
+      "outcome": "A planned-versus-actual cost waterfall.",
+      "skills": [
+        "Spreadsheets",
+        "Production planning"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "List production expenses.",
+        "Compute cost variances.",
+        "Annotate the largest overrun."
+      ]
+    },
+    {
+      "id": "idea-heat-island-walk",
+      "title": "Heat Island Walk",
+      "problem": "Shaded streets feel much cooler.",
+      "outcome": "A temperature transect with shade annotations.",
+      "skills": [
+        "GIS",
+        "Fieldwork"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Choose observation points.",
+        "Pair readings with shade estimates.",
+        "Chart street-level differences."
+      ]
+    },
+    {
+      "id": "idea-match-momentum",
+      "title": "Match Momentum",
+      "problem": "Final scores hide turning points.",
+      "outcome": "A possession timeline for a team match.",
+      "skills": [
+        "Python",
+        "Sports analysis"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Tag changes of possession.",
+        "Calculate scoring runs.",
+        "Annotate turning points."
+      ]
+    },
+    {
+      "id": "idea-queue-fairness-audit",
+      "title": "Queue Fairness Audit",
+      "problem": "Priority lines delay general visitors.",
+      "outcome": "A wait percentile comparison by queue type.",
+      "skills": [
+        "R",
+        "Service research"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Model two queue policies.",
+        "Compare median and tail waits.",
+        "Report fairness tradeoffs."
+      ]
+    },
+    {
+      "id": "idea-ingredient-inflation",
+      "title": "Ingredient Inflation",
+      "problem": "Small price hikes change menu costs.",
+      "outcome": "A recipe cost index across months.",
+      "skills": [
+        "SQL",
+        "Menu research"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Build a fixed ingredient basket.",
+        "Normalize package sizes.",
+        "Chart monthly cost changes."
+      ]
+    },
+    {
+      "id": "idea-journal-bridges",
+      "title": "Journal Bridges",
+      "problem": "Related research fields rarely connect.",
+      "outcome": "A citation network of fictional papers.",
+      "skills": [
+        "Graph analysis",
+        "Research synthesis"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Write a small citation dataset.",
+        "Identify bridging papers.",
+        "Validate community labels."
+      ]
+    },
+    {
+      "id": "idea-wind-rose-window",
+      "title": "Wind Rose Window",
+      "problem": "Event tents face unpredictable wind.",
+      "outcome": "A seasonal wind direction chart.",
+      "skills": [
+        "Python",
+        "Information design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Generate hourly wind records.",
+        "Bin directions and speeds.",
+        "Compare two seasons."
+      ]
+    },
+    {
+      "id": "idea-volunteer-retention",
+      "title": "Volunteer Retention",
+      "problem": "First-time helpers rarely return.",
+      "outcome": "A cohort retention dashboard.",
+      "skills": [
+        "SQL",
+        "Survey design"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Create anonymous shift histories.",
+        "Group helpers by first month.",
+        "Compare return rates."
+      ]
+    },
+    {
+      "id": "idea-ticket-price-ladder",
+      "title": "Ticket Price Ladder",
+      "problem": "Buyers cannot compare seating value.",
+      "outcome": "A venue price and sightline scatterplot.",
+      "skills": [
+        "Spreadsheets",
+        "Visual research"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Score mock seat views.",
+        "Join prices to sections.",
+        "Highlight low-cost clear views."
+      ]
+    },
+    {
+      "id": "idea-storefront-experiments",
+      "title": "Storefront Experiments",
+      "problem": "Shops misread small conversion changes.",
+      "outcome": "A simulated experiment analysis with uncertainty.",
+      "skills": [
+        "Statistics",
+        "UX research"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Define two storefront variants.",
+        "Generate randomized visits.",
+        "Report interval estimates."
+      ]
+    },
+    {
+      "id": "idea-call-center-echo",
+      "title": "Call Center Echo",
+      "problem": "Repeat contacts inflate support volume.",
+      "outcome": "A repeat-contact funnel by issue type.",
+      "skills": [
+        "SQL",
+        "Service design"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Link fictional calls by case.",
+        "Measure repeat intervals.",
+        "Rank unresolved topics."
+      ]
+    },
+    {
+      "id": "idea-marathon-splits",
+      "title": "Marathon Splits",
+      "problem": "Runners fade late in races.",
+      "outcome": "A split-time consistency dashboard.",
+      "skills": [
+        "Python",
+        "Sports journalism"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Normalize segment distances.",
+        "Compare early and late pace.",
+        "Visualize pace variation."
+      ]
+    },
+    {
+      "id": "idea-festival-spillover",
+      "title": "Festival Spillover",
+      "problem": "Concurrent acts divide audiences.",
+      "outcome": "A schedule overlap matrix.",
+      "skills": [
+        "Spreadsheets",
+        "Event planning"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Map set times.",
+        "Measure overlapping minutes.",
+        "Suggest a revised running order."
+      ]
+    },
+    {
+      "id": "idea-translation-gaps",
+      "title": "Translation Gaps",
+      "problem": "Readers wait unevenly for translations.",
+      "outcome": "A language release lag report.",
+      "skills": [
+        "R",
+        "Publishing research"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Pair original and translated editions.",
+        "Calculate publication delays.",
+        "Compare median lag across languages."
+      ]
+    },
+    {
+      "id": "idea-art-auction-signals",
+      "title": "Art Auction Signals",
+      "problem": "Outliers distort artwork price averages.",
+      "outcome": "A robust price analysis by medium.",
+      "skills": [
+        "Python",
+        "Art research"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Create mock auction results.",
+        "Compare trimmed means and medians.",
+        "Explain an extreme sale."
+      ]
+    },
+    {
+      "id": "idea-delivery-territory-lab",
+      "title": "Delivery Territory Lab",
+      "problem": "Uneven districts overload couriers.",
+      "outcome": "An interactive workload partition map.",
+      "skills": [
+        "Spatial analysis",
+        "Logistics"
+      ],
+      "hours": 26,
+      "level": "Advanced",
+      "steps": [
+        "Place fictional delivery points.",
+        "Balance stops across districts.",
+        "Stress-test a dense neighborhood."
+      ]
+    }
+  ]
+}

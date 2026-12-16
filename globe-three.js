@@ -1,0 +1,27 @@
+// Only the Three.js features used by the pinned GLOBE release and our globe surface.
+export {
+  WebGLRenderer,
+  Scene,
+  Color,
+  Mesh,
+  Vector2,
+  Vector3,
+  BufferAttribute,
+  BufferGeometry,
+  LineBasicMaterial,
+  LineSegments,
+  EdgesGeometry,
+  Group,
+  AdditiveBlending,
+  DynamicDrawUsage,
+  AmbientLight,
+  SpotLight,
+  MeshLambertMaterial,
+  Object3D,
+  PerspectiveCamera,
+  SphereGeometry,
+  Points,
+  PointsMaterial,
+  ShaderMaterial,
+} from 'three'
+export const VertexColors = true

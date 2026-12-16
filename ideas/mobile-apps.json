@@ -1,0 +1,430 @@
+{
+  "category": "Mobile Apps",
+  "ideas": [
+    {
+      "id": "idea-trail-echo",
+      "title": "Trail Echo",
+      "problem": "Hikers forget trail landmarks.",
+      "outcome": "An offline voice journal tied to waypoints.",
+      "skills": [
+        "Kotlin",
+        "Field testing"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Record three landmark notes.",
+        "Pair clips with coordinates.",
+        "Replay a walk in airplane mode."
+      ]
+    },
+    {
+      "id": "idea-pocket-palette",
+      "title": "Pocket Palette",
+      "problem": "Painters forget color mixtures.",
+      "outcome": "A camera swatch book with paint ratios.",
+      "skills": [
+        "Flutter",
+        "Color theory"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Photograph five paint samples.",
+        "Attach mixing proportions.",
+        "Compare swatches under daylight."
+      ]
+    },
+    {
+      "id": "idea-quiet-exit",
+      "title": "Quiet Exit",
+      "problem": "Riders miss stops while reading.",
+      "outcome": "A location-triggered vibration alarm.",
+      "skills": [
+        "Geofencing",
+        "UX testing"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Choose sample transit stops.",
+        "Build a distance trigger.",
+        "Replay a simulated trip."
+      ]
+    },
+    {
+      "id": "idea-wardrobe-roll",
+      "title": "Wardrobe Roll",
+      "problem": "Travelers repack the same outfits.",
+      "outcome": "A swipeable outfit calendar for trips.",
+      "skills": [
+        "Swift",
+        "Styling"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Photograph six garments.",
+        "Assemble daily looks.",
+        "Generate a unique packing list."
+      ]
+    },
+    {
+      "id": "idea-page-whisper",
+      "title": "Page Whisper",
+      "problem": "Readers lose memorable passages.",
+      "outcome": "A page-indexed quotation journal.",
+      "skills": [
+        "Flutter",
+        "Editing"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Design a quote card.",
+        "Index excerpts by page.",
+        "Retrieve entries by book."
+      ]
+    },
+    {
+      "id": "idea-crowd-count-tap",
+      "title": "Crowd Count Tap",
+      "problem": "Door staff lose attendance totals.",
+      "outcome": "A two-way entry counter with undo.",
+      "skills": [
+        "Kotlin",
+        "Usability testing"
+      ],
+      "hours": 5,
+      "level": "Beginner",
+      "steps": [
+        "Mock a venue entrance.",
+        "Add large entry and exit controls.",
+        "Reconcile a scripted crowd."
+      ]
+    },
+    {
+      "id": "idea-signal-slate",
+      "title": "Signal Slate",
+      "problem": "Stage crews need silent messages.",
+      "outcome": "A full-screen gesture-controlled cue display.",
+      "skills": [
+        "Swift",
+        "Typography"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Select five stage cues.",
+        "Map gestures to messages.",
+        "Test readability across a room."
+      ]
+    },
+    {
+      "id": "idea-pantry-lens",
+      "title": "Pantry Lens",
+      "problem": "Shoppers misread unit prices.",
+      "outcome": "A phone scanner comparing package costs.",
+      "skills": [
+        "OCR",
+        "Consumer research"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Collect sample price labels.",
+        "Extract units and quantities.",
+        "Verify mixed-unit comparisons."
+      ]
+    },
+    {
+      "id": "idea-bird-call-diary",
+      "title": "Bird Call Diary",
+      "problem": "Birders struggle to revisit sightings.",
+      "outcome": "A seasonal sighting log with audio clips.",
+      "skills": [
+        "Android",
+        "Sound recording"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Define sighting fields.",
+        "Save calls by habitat.",
+        "Compare monthly observations."
+      ]
+    },
+    {
+      "id": "idea-doodle-duet",
+      "title": "Doodle Duet",
+      "problem": "Friends cannot sketch offline together.",
+      "outcome": "A nearby-device collaborative drawing pad.",
+      "skills": [
+        "Bluetooth",
+        "Illustration"
+      ],
+      "hours": 26,
+      "level": "Advanced",
+      "steps": [
+        "Create a shared canvas.",
+        "Exchange stroke coordinates.",
+        "Rejoin after disconnection."
+      ]
+    },
+    {
+      "id": "idea-receipt-ribbon",
+      "title": "Receipt Ribbon",
+      "problem": "Thermal receipts fade before returns.",
+      "outcome": "A photo wallet with return deadlines.",
+      "skills": [
+        "React Native",
+        "Testing"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Create mock purchase slips.",
+        "Attach return windows.",
+        "Schedule a reminder."
+      ]
+    },
+    {
+      "id": "idea-pace-pattern",
+      "title": "Pace Pattern",
+      "problem": "Dancers lose tempo during practice.",
+      "outcome": "A vibration metronome for odd rhythms.",
+      "skills": [
+        "Swift",
+        "Music theory"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Write three rhythm patterns.",
+        "Translate beats to haptics.",
+        "Measure drift over one minute."
+      ]
+    },
+    {
+      "id": "idea-pocket-prompter",
+      "title": "Pocket Prompter",
+      "problem": "Speakers rush through prepared notes.",
+      "outcome": "A tap-paced teleprompter with line markers.",
+      "skills": [
+        "Flutter",
+        "Public speaking"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Split a talk into phrases.",
+        "Add thumb-friendly advance controls.",
+        "Rehearse at two speeds."
+      ]
+    },
+    {
+      "id": "idea-shelf-signal",
+      "title": "Shelf Signal",
+      "problem": "Collectors buy duplicate books.",
+      "outcome": "An offline ISBN collection checker.",
+      "skills": [
+        "Barcode scanning",
+        "Cataloging"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Enter sample titles.",
+        "Match scans against saved editions.",
+        "Test two editions of one title."
+      ]
+    },
+    {
+      "id": "idea-frame-match",
+      "title": "Frame Match",
+      "problem": "Repeat photos drift out of alignment.",
+      "outcome": "A camera overlay for before-and-after shots.",
+      "skills": [
+        "Camera APIs",
+        "Photography"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Select a reference scene.",
+        "Overlay a translucent reference.",
+        "Capture aligned image pairs."
+      ]
+    },
+    {
+      "id": "idea-fare-fold",
+      "title": "Fare Fold",
+      "problem": "Commuters forget pass expiry dates.",
+      "outcome": "A local transit pass renewal widget.",
+      "skills": [
+        "Android",
+        "Visual design"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Define pass validity periods.",
+        "Display remaining days.",
+        "Test month boundaries."
+      ]
+    },
+    {
+      "id": "idea-handy-chords",
+      "title": "Handy Chords",
+      "problem": "Musicians forget alternate tunings.",
+      "outcome": "An interactive fretboard for custom tunings.",
+      "skills": [
+        "Flutter",
+        "Music theory"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Map notes to frets.",
+        "Implement per-string tuning.",
+        "Verify open chord shapes."
+      ]
+    },
+    {
+      "id": "idea-pocket-lineup",
+      "title": "Pocket Lineup",
+      "problem": "Coaches lose track of substitutions.",
+      "outcome": "A sideline roster with playtime totals.",
+      "skills": [
+        "Kotlin",
+        "Sports research"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Define a small roster.",
+        "Track player changes.",
+        "Check individual playing minutes."
+      ]
+    },
+    {
+      "id": "idea-plant-passport",
+      "title": "Plant Passport",
+      "problem": "Cuttings lose their origin stories.",
+      "outcome": "A photo lineage tree for propagated plants.",
+      "skills": [
+        "SQLite",
+        "Botany"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Label parent plants.",
+        "Attach dated cutting records.",
+        "Trace three generations."
+      ]
+    },
+    {
+      "id": "idea-flash-phrase",
+      "title": "Flash Phrase",
+      "problem": "Visitors struggle to order offline.",
+      "outcome": "A bilingual phrase deck with recorded speech.",
+      "skills": [
+        "Swift",
+        "Translation"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Write ten market phrases.",
+        "Record paired translations.",
+        "Try hands-free playback."
+      ]
+    },
+    {
+      "id": "idea-tactile-compass",
+      "title": "Tactile Compass",
+      "problem": "Sightseers keep staring at maps.",
+      "outcome": "A heading guide using directional pulses.",
+      "skills": [
+        "Sensor fusion",
+        "Field research"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Mock a destination bearing.",
+        "Map heading errors to pulses.",
+        "Evaluate simulated turns."
+      ]
+    },
+    {
+      "id": "idea-tiny-wins-reel",
+      "title": "Tiny Wins Reel",
+      "problem": "Makers overlook daily progress.",
+      "outcome": "A one-second-a-day creation montage.",
+      "skills": [
+        "Video encoding",
+        "Storytelling"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Capture seven short clips.",
+        "Trim clips to equal lengths.",
+        "Render a weekly reel."
+      ]
+    },
+    {
+      "id": "idea-cupboard-fit",
+      "title": "Cupboard Fit",
+      "problem": "Buyers forget furniture dimensions.",
+      "outcome": "A pocket room measurement notebook.",
+      "skills": [
+        "React Native",
+        "Interior design"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Sketch a wall.",
+        "Store scaled dimensions.",
+        "Check a sample shelf fit."
+      ]
+    },
+    {
+      "id": "idea-voice-splitter",
+      "title": "Voice Splitter",
+      "problem": "Interviewers lose speaker timestamps.",
+      "outcome": "A recorder with live speaker markers.",
+      "skills": [
+        "Audio APIs",
+        "Interviewing"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Script a two-person chat.",
+        "Stamp each speaker change.",
+        "Export a timestamped outline."
+      ]
+    },
+    {
+      "id": "idea-sleepy-screen",
+      "title": "Sleepy Screen",
+      "problem": "Late notifications break reading flow.",
+      "outcome": "A distraction-free local text reader.",
+      "skills": [
+        "Kotlin",
+        "Typography"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Choose reading presets.",
+        "Build a dim reading view.",
+        "Restore the last paragraph."
+      ]
+    }
+  ]
+}

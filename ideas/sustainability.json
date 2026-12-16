@@ -1,0 +1,430 @@
+{
+  "category": "Sustainability",
+  "ideas": [
+    {
+      "id": "idea-second-spin",
+      "title": "Second Spin",
+      "problem": "Wearable clothes get discarded.",
+      "outcome": "A clothing swap catalog with size matching.",
+      "skills": [
+        "React",
+        "Textile research"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Define garment condition labels.",
+        "Match offers by size.",
+        "Stage a three-person exchange."
+      ]
+    },
+    {
+      "id": "idea-watt-window",
+      "title": "Watt Window",
+      "problem": "Idle appliances waste electricity.",
+      "outcome": "A standby energy estimate worksheet.",
+      "skills": [
+        "Spreadsheets",
+        "Energy research"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "List sample standby ratings.",
+        "Estimate overnight consumption.",
+        "Rank avoidable loads."
+      ]
+    },
+    {
+      "id": "idea-compost-compass",
+      "title": "Compost Compass",
+      "problem": "Food scraps enter the wrong bin.",
+      "outcome": "A searchable guide for a fictional compost scheme.",
+      "skills": [
+        "JavaScript",
+        "Content design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Define accepted materials.",
+        "Index common item names.",
+        "Test confusing mixed items."
+      ]
+    },
+    {
+      "id": "idea-refill-route",
+      "title": "Refill Route",
+      "problem": "Travelers cannot find bottle refills.",
+      "outcome": "An offline map of verified refill points.",
+      "skills": [
+        "GIS",
+        "Fieldwork"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Survey sample fountains.",
+        "Record opening hours.",
+        "Export a walking map."
+      ]
+    },
+    {
+      "id": "idea-repair-stories",
+      "title": "Repair Stories",
+      "problem": "Good repair knowledge gets lost.",
+      "outcome": "A searchable clothing mending archive.",
+      "skills": [
+        "HTML",
+        "Photography"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Document three fabric tears.",
+        "Photograph mending stages.",
+        "Index examples by fabric."
+      ]
+    },
+    {
+      "id": "idea-lunch-leftovers",
+      "title": "Lunch Leftovers",
+      "problem": "Catering teams overorder portions.",
+      "outcome": "A meal waste weighing and planning workbook.",
+      "skills": [
+        "SQL",
+        "Food research"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Log simulated serving counts.",
+        "Compare leftovers by dish.",
+        "Recommend next-event portions."
+      ]
+    },
+    {
+      "id": "idea-rain-garden-fit",
+      "title": "Rain Garden Fit",
+      "problem": "Paved courtyards shed rainwater.",
+      "outcome": "A courtyard runoff comparison model.",
+      "skills": [
+        "Python",
+        "Landscape planning"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Sketch surface areas.",
+        "Model three rainfall scenarios.",
+        "Compare planted layouts."
+      ]
+    },
+    {
+      "id": "idea-shade-tomorrow",
+      "title": "Shade Tomorrow",
+      "problem": "New trees compete for space.",
+      "outcome": "A ten-year canopy simulation.",
+      "skills": [
+        "GIS",
+        "Urban design"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Plot hypothetical planting positions.",
+        "Project annual canopy widths.",
+        "Identify future canopy conflicts."
+      ]
+    },
+    {
+      "id": "idea-reusable-cup-loop",
+      "title": "Reusable Cup Loop",
+      "problem": "Borrowed café cups go unreturned.",
+      "outcome": "A reusable cup deposit reconciliation tool.",
+      "skills": [
+        "SQLite",
+        "Service design"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Model cup circulation.",
+        "Record issues and returns.",
+        "Reconcile unclaimed deposits."
+      ]
+    },
+    {
+      "id": "idea-fabric-puzzle",
+      "title": "Fabric Puzzle",
+      "problem": "Pattern cutting leaves large scraps.",
+      "outcome": "A cutting layout optimizer for tote bags.",
+      "skills": [
+        "Geometry",
+        "Sewing"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Measure pattern pieces.",
+        "Pack shapes onto fabric.",
+        "Compare offcut areas."
+      ]
+    },
+    {
+      "id": "idea-pollinator-calendar",
+      "title": "Pollinator Calendar",
+      "problem": "Gardens have long bloom gaps.",
+      "outcome": "A seasonal flower coverage planner.",
+      "skills": [
+        "JavaScript",
+        "Botany"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Gather bloom windows.",
+        "Overlay flowering periods.",
+        "Suggest gap-filling plants."
+      ]
+    },
+    {
+      "id": "idea-print-less-preview",
+      "title": "Print Less Preview",
+      "problem": "Documents waste nearly blank pages.",
+      "outcome": "A print layout waste inspector.",
+      "skills": [
+        "CSS",
+        "Print design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Create uneven sample pages.",
+        "Detect sparse final pages.",
+        "Compare compact print layouts."
+      ]
+    },
+    {
+      "id": "idea-e-waste-passport",
+      "title": "E-Waste Passport",
+      "problem": "Retired electronics lack disposal records.",
+      "outcome": "A device retirement and collection register.",
+      "skills": [
+        "SQL",
+        "Inventory research"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Create sample asset histories.",
+        "Record collection receipts.",
+        "Summarize unresolved devices."
+      ]
+    },
+    {
+      "id": "idea-low-data-gallery",
+      "title": "Low Data Gallery",
+      "problem": "Large portfolios waste bandwidth.",
+      "outcome": "An image budget and compression comparison page.",
+      "skills": [
+        "Web performance",
+        "Photography"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Capture original file sizes.",
+        "Render compressed alternatives.",
+        "Compare bytes and visual quality."
+      ]
+    },
+    {
+      "id": "idea-seasonal-menu-wheel",
+      "title": "Seasonal Menu Wheel",
+      "problem": "Menus ignore seasonal availability.",
+      "outcome": "A rotating local produce calendar.",
+      "skills": [
+        "SVG",
+        "Food writing"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Draft a regional harvest table.",
+        "Draw a twelve-month wheel.",
+        "Suggest seasonal substitutions."
+      ]
+    },
+    {
+      "id": "idea-ferry-footprint",
+      "title": "Ferry Footprint",
+      "problem": "Travel plans hide transport tradeoffs.",
+      "outcome": "A trip comparison with adjustable emission factors.",
+      "skills": [
+        "JavaScript",
+        "Research"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Define illustrative transport factors.",
+        "Calculate per-person estimates.",
+        "Compare occupancy assumptions."
+      ]
+    },
+    {
+      "id": "idea-greywater-sketch",
+      "title": "Greywater Sketch",
+      "problem": "Buildings lose track of water uses.",
+      "outcome": "A conceptual water flow diagram for a model dorm.",
+      "skills": [
+        "Data modeling",
+        "Diagramming"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "List fictional water uses.",
+        "Balance daily inflows and outflows.",
+        "Visualize potential savings."
+      ]
+    },
+    {
+      "id": "idea-beach-debris-grid",
+      "title": "Beach Debris Grid",
+      "problem": "Cleanup teams revisit clean patches.",
+      "outcome": "A litter density survey grid.",
+      "skills": [
+        "GIS",
+        "Volunteer planning"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Divide a sample beach into cells.",
+        "Record counts by material.",
+        "Rank cleanup zones."
+      ]
+    },
+    {
+      "id": "idea-material-library",
+      "title": "Material Library",
+      "problem": "Student models waste leftover board.",
+      "outcome": "An offcut exchange with dimension search.",
+      "skills": [
+        "React",
+        "Maker research"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Photograph sample offcuts.",
+        "Index usable dimensions.",
+        "Match a model parts list."
+      ]
+    },
+    {
+      "id": "idea-dark-sky-diary",
+      "title": "Dark Sky Diary",
+      "problem": "Excess light obscures night skies.",
+      "outcome": "A neighborhood star visibility journal.",
+      "skills": [
+        "Python",
+        "Astronomy"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Choose a reference star pattern.",
+        "Record visible stars by site.",
+        "Compare clear-night counts."
+      ]
+    },
+    {
+      "id": "idea-solar-study-roof",
+      "title": "Solar Study Roof",
+      "problem": "Buildings shade possible solar sites.",
+      "outcome": "A rooftop shade duration model.",
+      "skills": [
+        "3D modeling",
+        "Spatial analysis"
+      ],
+      "hours": 26,
+      "level": "Advanced",
+      "steps": [
+        "Sketch a miniature skyline.",
+        "Project sample sun angles.",
+        "Map unshaded roof hours."
+      ]
+    },
+    {
+      "id": "idea-packaging-scale",
+      "title": "Packaging Scale",
+      "problem": "Excess wrapping goes unmeasured.",
+      "outcome": "A packaging-to-product mass scorecard.",
+      "skills": [
+        "Spreadsheets",
+        "Product research"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Weigh sample packages.",
+        "Separate material categories.",
+        "Compare mass ratios."
+      ]
+    },
+    {
+      "id": "idea-wetland-sound-map",
+      "title": "Wetland Sound Map",
+      "problem": "Habitat changes go unheard.",
+      "outcome": "A seasonal ambient soundscape archive.",
+      "skills": [
+        "Audio analysis",
+        "Field recording"
+      ],
+      "hours": 21,
+      "level": "Advanced",
+      "steps": [
+        "Collect nonverbal nature clips.",
+        "Map recordings by season.",
+        "Compare frequency ranges."
+      ]
+    },
+    {
+      "id": "idea-laundry-line-planner",
+      "title": "Laundry Line Planner",
+      "problem": "Drying racks sit unused on clear days.",
+      "outcome": "A drying window planner from sample forecasts.",
+      "skills": [
+        "JavaScript",
+        "Weather research"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Mock hourly weather data.",
+        "Score dry breezy windows.",
+        "Compare indoor and outdoor choices."
+      ]
+    },
+    {
+      "id": "idea-battery-life-bench",
+      "title": "Battery Life Bench",
+      "problem": "Rechargeable cells retire prematurely.",
+      "outcome": "A charge-cycle visualization using synthetic logs.",
+      "skills": [
+        "Python",
+        "Data QA"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Generate capacity histories.",
+        "Calculate retention across cycles.",
+        "Flag inconsistent measurements."
+      ]
+    }
+  ]
+}

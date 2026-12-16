@@ -1,0 +1,430 @@
+{
+  "category": "Social Impact",
+  "ideas": [
+    {
+      "id": "idea-skill-circle",
+      "title": "Skill Circle",
+      "problem": "Neighbors lack affordable practical help.",
+      "outcome": "A time-credit exchange for community favors.",
+      "skills": [
+        "React",
+        "Community research"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Define equal-time exchange rules.",
+        "Build offer and request matching.",
+        "Balance a three-way exchange."
+      ]
+    },
+    {
+      "id": "idea-food-box-builder",
+      "title": "Food Box Builder",
+      "problem": "Donation boxes miss household needs.",
+      "outcome": "A preference-aware pantry packing prototype.",
+      "skills": [
+        "Python",
+        "Volunteer coordination"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Model fictional pantry stock.",
+        "Match requests to available items.",
+        "Report unmet preferences."
+      ]
+    },
+    {
+      "id": "idea-street-memory",
+      "title": "Street Memory",
+      "problem": "Local histories disappear with redevelopment.",
+      "outcome": "A consent-based neighborhood oral history map.",
+      "skills": [
+        "GIS",
+        "Interviewing"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Draft an interview release.",
+        "Record staged neighborhood memories.",
+        "Map approved clips."
+      ]
+    },
+    {
+      "id": "idea-letter-bridge",
+      "title": "Letter Bridge",
+      "problem": "Community notices exclude newcomers.",
+      "outcome": "A bilingual public notice template library.",
+      "skills": [
+        "HTML",
+        "Translation"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Choose recurring notice types.",
+        "Translate two fictional notices.",
+        "Check print alignment."
+      ]
+    },
+    {
+      "id": "idea-shelter-supply-board",
+      "title": "Shelter Supply Board",
+      "problem": "Donors send unneeded supplies.",
+      "outcome": "A priority-ranked donation wishlist with pledges.",
+      "skills": [
+        "React",
+        "Service research"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Mock shelter requests.",
+        "Deduct pledged quantities.",
+        "Reset expired pledges."
+      ]
+    },
+    {
+      "id": "idea-civic-minutes",
+      "title": "Civic Minutes",
+      "problem": "Public meetings bury action items.",
+      "outcome": "A searchable decision digest from mock minutes.",
+      "skills": [
+        "JavaScript",
+        "Editing"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Draft fictional meeting records.",
+        "Index motions and deadlines.",
+        "Trace one issue across meetings."
+      ]
+    },
+    {
+      "id": "idea-street-fix-diary",
+      "title": "Street Fix Diary",
+      "problem": "Residents lose track of repair requests.",
+      "outcome": "A neighborhood repair progress timeline.",
+      "skills": [
+        "SQLite",
+        "Community reporting"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Map fictional sidewalk issues.",
+        "Track status evidence.",
+        "Summarize unresolved reports."
+      ]
+    },
+    {
+      "id": "idea-playground-voices",
+      "title": "Playground Voices",
+      "problem": "Children’s spaces miss caregiver priorities.",
+      "outcome": "A participatory park design voting kit.",
+      "skills": [
+        "HTML",
+        "Facilitation"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Draw playground options.",
+        "Print a visual ballot.",
+        "Summarize mock preferences."
+      ]
+    },
+    {
+      "id": "idea-volunteer-microtasks",
+      "title": "Volunteer Microtasks",
+      "problem": "Short volunteer windows go unused.",
+      "outcome": "A board of tasks under thirty minutes.",
+      "skills": [
+        "React",
+        "Volunteer research"
+      ],
+      "hours": 11,
+      "level": "Intermediate",
+      "steps": [
+        "Break down a donation drive.",
+        "Filter jobs by available minutes.",
+        "Record completed handoffs."
+      ]
+    },
+    {
+      "id": "idea-community-fridge-log",
+      "title": "Community Fridge Log",
+      "problem": "Shared fridge stocks are hard to predict.",
+      "outcome": "An anonymous shelf availability snapshot.",
+      "skills": [
+        "JavaScript",
+        "Service design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Sketch shelf categories.",
+        "Update coarse stock levels.",
+        "Mark stale snapshots."
+      ]
+    },
+    {
+      "id": "idea-language-partners",
+      "title": "Language Partners",
+      "problem": "New residents lack conversation practice.",
+      "outcome": "A reciprocal language pairing simulator.",
+      "skills": [
+        "Algorithms",
+        "Community outreach"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Design fictional partner profiles.",
+        "Score mutual language preferences.",
+        "Review unmatched requests."
+      ]
+    },
+    {
+      "id": "idea-grant-deadline-desk",
+      "title": "Grant Deadline Desk",
+      "problem": "Small nonprofits miss funding windows.",
+      "outcome": "A funding calendar with document readiness checks.",
+      "skills": [
+        "JavaScript",
+        "Grant writing"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Invent three funding calls.",
+        "List required attachments.",
+        "Generate a preparation timeline."
+      ]
+    },
+    {
+      "id": "idea-bus-stop-voices",
+      "title": "Bus Stop Voices",
+      "problem": "Transit feedback misses quieter riders.",
+      "outcome": "A printable and digital rider feedback kit.",
+      "skills": [
+        "Forms",
+        "Survey design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Draft neutral stop questions.",
+        "Collect practice responses.",
+        "Compare paper and digital coverage."
+      ]
+    },
+    {
+      "id": "idea-fair-shift-audit",
+      "title": "Fair Shift Audit",
+      "problem": "Unpopular duties fall to the same people.",
+      "outcome": "A rotation fairness report for volunteer teams.",
+      "skills": [
+        "SQL",
+        "Facilitation"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Model undesirable shift assignments.",
+        "Measure repeat allocations.",
+        "Suggest a balanced rotation."
+      ]
+    },
+    {
+      "id": "idea-toolbox-translation",
+      "title": "Toolbox Translation",
+      "problem": "Repair events face language barriers.",
+      "outcome": "A multilingual illustrated tool index.",
+      "skills": [
+        "HTML",
+        "Illustration"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Draw common workshop items.",
+        "Add reviewed bilingual names.",
+        "Test lookup by picture."
+      ]
+    },
+    {
+      "id": "idea-neighborhood-newsprint",
+      "title": "Neighborhood Newsprint",
+      "problem": "Offline readers miss digital updates.",
+      "outcome": "A printable digest generator for local announcements.",
+      "skills": [
+        "CSS",
+        "Editorial design"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Create sample announcements.",
+        "Flow notices into columns.",
+        "Print a legible single sheet."
+      ]
+    },
+    {
+      "id": "idea-care-handoff-notes",
+      "title": "Care Handoff Notes",
+      "problem": "Helpers duplicate household errands.",
+      "outcome": "A private daily handoff board for errands.",
+      "skills": [
+        "React",
+        "Service design"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "List recurring household errands.",
+        "Add completion and handoff notes.",
+        "Rehearse a helper change."
+      ]
+    },
+    {
+      "id": "idea-public-bench-atlas",
+      "title": "Public Bench Atlas",
+      "problem": "Walkers struggle to find rest spots.",
+      "outcome": "A map of seating with shade and backrest details.",
+      "skills": [
+        "GIS",
+        "Field surveys"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Define bench attributes.",
+        "Survey a short loop.",
+        "Highlight long gaps between seats."
+      ]
+    },
+    {
+      "id": "idea-community-budget-table",
+      "title": "Community Budget Table",
+      "problem": "Residents struggle to weigh proposals.",
+      "outcome": "A participatory budget allocation simulator.",
+      "skills": [
+        "JavaScript",
+        "Facilitation"
+      ],
+      "hours": 19,
+      "level": "Advanced",
+      "steps": [
+        "Invent neighborhood proposals.",
+        "Allocate limited voting credits.",
+        "Compare funding outcomes."
+      ]
+    },
+    {
+      "id": "idea-winter-kit-coordinator",
+      "title": "Winter Kit Coordinator",
+      "problem": "Clothing drives miss requested sizes.",
+      "outcome": "A size-specific donation gap dashboard.",
+      "skills": [
+        "SQL",
+        "Logistics"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Model anonymous size requests.",
+        "Match inventory to kits.",
+        "List missing sizes."
+      ]
+    },
+    {
+      "id": "idea-mutual-aid-directory",
+      "title": "Mutual Aid Directory",
+      "problem": "Outdated listings waste travel time.",
+      "outcome": "A fictional service directory with verification dates.",
+      "skills": [
+        "React",
+        "Research"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Draft sample service entries.",
+        "Add expiry and review dates.",
+        "Filter stale listings."
+      ]
+    },
+    {
+      "id": "idea-welcome-walk",
+      "title": "Welcome Walk",
+      "problem": "New arrivals struggle with local landmarks.",
+      "outcome": "A printable orientation walk with picture cues.",
+      "skills": [
+        "SVG",
+        "Community storytelling"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Choose a fictional welcome route.",
+        "Draw landmark cards.",
+        "Test navigation from pictures."
+      ]
+    },
+    {
+      "id": "idea-storybook-dispatch",
+      "title": "Storybook Dispatch",
+      "problem": "Remote libraries receive mismatched books.",
+      "outcome": "A donation bundle matcher by reading preference.",
+      "skills": [
+        "Python",
+        "Library outreach"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Catalog fictional book donations.",
+        "Match requests by genre and language.",
+        "Audit bundle variety."
+      ]
+    },
+    {
+      "id": "idea-volunteer-journey-costs",
+      "title": "Volunteer Journey Costs",
+      "problem": "Travel expenses deter participation.",
+      "outcome": "A travel reimbursement planning calculator.",
+      "skills": [
+        "Spreadsheets",
+        "Volunteer research"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Mock helper travel distances.",
+        "Compare two reimbursement policies.",
+        "Estimate event budget needs."
+      ]
+    },
+    {
+      "id": "idea-mobile-market-stops",
+      "title": "Mobile Market Stops",
+      "problem": "Produce vans underserve outer streets.",
+      "outcome": "A fair rotating market stop scheduler.",
+      "skills": [
+        "Optimization",
+        "Community mapping"
+      ],
+      "hours": 25,
+      "level": "Advanced",
+      "steps": [
+        "Map fictional demand clusters.",
+        "Optimize stops under travel limits.",
+        "Compare coverage across weeks."
+      ]
+    }
+  ]
+}

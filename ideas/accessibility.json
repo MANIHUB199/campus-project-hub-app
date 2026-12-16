@@ -1,0 +1,430 @@
+{
+  "category": "Accessibility",
+  "ideas": [
+    {
+      "id": "idea-caption-clock",
+      "title": "Caption Clock",
+      "problem": "Captions drift from dialogue.",
+      "outcome": "A subtitle timing editor with waveform preview.",
+      "skills": [
+        "Web Audio",
+        "Transcription"
+      ],
+      "hours": 21,
+      "level": "Advanced",
+      "steps": [
+        "Record a short dialogue.",
+        "Align captions to speech.",
+        "Check drift at the end."
+      ]
+    },
+    {
+      "id": "idea-keyboard-trail",
+      "title": "Keyboard Trail",
+      "problem": "Keyboard users lose focus position.",
+      "outcome": "A focus order map for a sample checkout.",
+      "skills": [
+        "HTML",
+        "Accessibility testing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Trace the original tab path.",
+        "Repair unreachable controls.",
+        "Document the improved sequence."
+      ]
+    },
+    {
+      "id": "idea-texture-transit",
+      "title": "Texture Transit",
+      "problem": "Color-only transit lines confuse riders.",
+      "outcome": "A textured route map with tactile print files.",
+      "skills": [
+        "SVG",
+        "Cartography"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Choose distinctive line patterns.",
+        "Mark transfer points.",
+        "Test a monochrome print."
+      ]
+    },
+    {
+      "id": "idea-clear-contract",
+      "title": "Clear Contract",
+      "problem": "Dense agreements exclude new readers.",
+      "outcome": "A plain-language companion for a fictional club agreement.",
+      "skills": [
+        "HTML",
+        "Editing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Identify complex passages.",
+        "Write paired summaries.",
+        "Test reader interpretation."
+      ]
+    },
+    {
+      "id": "idea-motion-choice",
+      "title": "Motion Choice",
+      "problem": "Scrolling effects trigger discomfort.",
+      "outcome": "A reduced-motion interactive gallery.",
+      "skills": [
+        "CSS",
+        "Motion design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Catalog motion triggers.",
+        "Add static equivalent transitions.",
+        "Verify system preference changes."
+      ]
+    },
+    {
+      "id": "idea-signboard-scale",
+      "title": "Signboard Scale",
+      "problem": "Distant signs have tiny lettering.",
+      "outcome": "A sign preview at simulated distances.",
+      "skills": [
+        "Canvas",
+        "Typography"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Define viewing distances.",
+        "Scale letter previews.",
+        "Compare legibility across typefaces."
+      ]
+    },
+    {
+      "id": "idea-audio-exhibit",
+      "title": "Audio Exhibit",
+      "problem": "Visual exhibits lack spoken context.",
+      "outcome": "An audio-described miniature exhibition.",
+      "skills": [
+        "JavaScript",
+        "Audio description"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Select three original artworks.",
+        "Record spatial descriptions.",
+        "Test audio-only navigation."
+      ]
+    },
+    {
+      "id": "idea-switch-shopper",
+      "title": "Switch Shopper",
+      "problem": "Small controls block switch input.",
+      "outcome": "A single-switch shopping list interface.",
+      "skills": [
+        "JavaScript",
+        "Assistive testing"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Model a scanning menu.",
+        "Add adjustable scanning speed.",
+        "Complete a list with one key."
+      ]
+    },
+    {
+      "id": "idea-plain-numbers",
+      "title": "Plain Numbers",
+      "problem": "Charts overwhelm low-numeracy readers.",
+      "outcome": "A chart-to-sentence summary widget.",
+      "skills": [
+        "JavaScript",
+        "Data storytelling"
+      ],
+      "hours": 11,
+      "level": "Intermediate",
+      "steps": [
+        "Choose three simple series.",
+        "Generate trend descriptions.",
+        "Compare claims with source values."
+      ]
+    },
+    {
+      "id": "idea-quiet-alerts",
+      "title": "Quiet Alerts",
+      "problem": "Important sounds go unnoticed.",
+      "outcome": "A visual alert panel for simulated household sounds.",
+      "skills": [
+        "React",
+        "Icon design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Select five household signals.",
+        "Map each to a visual pattern.",
+        "Test simultaneous alerts."
+      ]
+    },
+    {
+      "id": "idea-braille-label-planner",
+      "title": "Braille Label Planner",
+      "problem": "Organizers misjudge tactile label space.",
+      "outcome": "A printable cell spacing and layout preview.",
+      "skills": [
+        "SVG",
+        "Print design"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Model a cell grid.",
+        "Preview sample dot patterns.",
+        "Measure printed label spacing."
+      ]
+    },
+    {
+      "id": "idea-reading-rail",
+      "title": "Reading Rail",
+      "problem": "Long pages make line tracking hard.",
+      "outcome": "A keyboard-adjustable reading mask.",
+      "skills": [
+        "CSS",
+        "Usability research"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Build a sample article.",
+        "Add a movable line window.",
+        "Test zoom and wrapping."
+      ]
+    },
+    {
+      "id": "idea-easy-appointment",
+      "title": "Easy Appointment",
+      "problem": "Complex forms overwhelm visitors.",
+      "outcome": "A symbol-supported appointment request prototype.",
+      "skills": [
+        "HTML",
+        "Illustration"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Reduce the request to essential fields.",
+        "Draw paired symbol labels.",
+        "Test correcting an entry."
+      ]
+    },
+    {
+      "id": "idea-contrast-cartographer",
+      "title": "Contrast Cartographer",
+      "problem": "Poster text blends into photos.",
+      "outcome": "A background contrast sampling overlay.",
+      "skills": [
+        "Canvas",
+        "Visual QA"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Prepare image and text pairs.",
+        "Sample behind each caption.",
+        "Mark weak contrast regions."
+      ]
+    },
+    {
+      "id": "idea-slow-tap-studio",
+      "title": "Slow Tap Studio",
+      "problem": "Rapid taps cause accidental duplicates.",
+      "outcome": "A customizable touch confirmation panel.",
+      "skills": [
+        "JavaScript",
+        "Ergonomics"
+      ],
+      "hours": 9,
+      "level": "Intermediate",
+      "steps": [
+        "Simulate repeated touch events.",
+        "Offer adjustable confirmation delays.",
+        "Check deliberate repeated input."
+      ]
+    },
+    {
+      "id": "idea-screen-reader-scores",
+      "title": "Screen Reader Scores",
+      "problem": "Live match updates interrupt reading.",
+      "outcome": "A configurable spoken score summary.",
+      "skills": [
+        "ARIA",
+        "Sports writing"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Script match events.",
+        "Batch announcements by preference.",
+        "Review announcement order."
+      ]
+    },
+    {
+      "id": "idea-talk-board",
+      "title": "Talk Board",
+      "problem": "Speech barriers complicate quick requests.",
+      "outcome": "A customizable pictogram communication board.",
+      "skills": [
+        "Web Speech",
+        "Illustration"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Draw everyday request symbols.",
+        "Build tappable phrase sequences.",
+        "Try rearranging favorite phrases."
+      ]
+    },
+    {
+      "id": "idea-form-error-navigator",
+      "title": "Form Error Navigator",
+      "problem": "Errors hide far above submit buttons.",
+      "outcome": "A linked error summary component.",
+      "skills": [
+        "HTML",
+        "UX writing"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Write realistic field errors.",
+        "Link summary items to fields.",
+        "Retest keyboard correction."
+      ]
+    },
+    {
+      "id": "idea-zoom-lab",
+      "title": "Zoom Lab",
+      "problem": "Magnification clips navigation menus.",
+      "outcome": "A reflow demonstration with responsive controls.",
+      "skills": [
+        "CSS",
+        "QA testing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Build a crowded toolbar.",
+        "Wrap controls at narrow widths.",
+        "Check high zoom operation."
+      ]
+    },
+    {
+      "id": "idea-description-desk",
+      "title": "Description Desk",
+      "problem": "Authors skip image descriptions.",
+      "outcome": "An alt text drafting checklist with previews.",
+      "skills": [
+        "React",
+        "Content strategy"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Categorize image purposes.",
+        "Create context-specific prompts.",
+        "Review decorative image handling."
+      ]
+    },
+    {
+      "id": "idea-wheelchair-venue-notes",
+      "title": "Wheelchair Venue Notes",
+      "problem": "Listings omit entrance dimensions.",
+      "outcome": "A structured venue access report template.",
+      "skills": [
+        "Forms",
+        "Field research"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "List observable entrance features.",
+        "Collect sample measurements.",
+        "Publish a dated access summary."
+      ]
+    },
+    {
+      "id": "idea-transcript-finder",
+      "title": "Transcript Finder",
+      "problem": "Long audio transcripts lack navigation.",
+      "outcome": "A searchable transcript with seek links.",
+      "skills": [
+        "JavaScript",
+        "Caption editing"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Timestamp an original recording.",
+        "Index speaker turns.",
+        "Jump from matches to audio."
+      ]
+    },
+    {
+      "id": "idea-pause-friendly-forms",
+      "title": "Pause Friendly Forms",
+      "problem": "Timeouts erase slow responses.",
+      "outcome": "A session extension and draft recovery demo.",
+      "skills": [
+        "React",
+        "Accessibility QA"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Simulate a short timeout.",
+        "Add extend and save controls.",
+        "Restore partially entered answers."
+      ]
+    },
+    {
+      "id": "idea-visible-beat",
+      "title": "Visible Beat",
+      "problem": "Dancers cannot rely on audio cues.",
+      "outcome": "A gentle visual rhythm conductor.",
+      "skills": [
+        "Canvas",
+        "Choreography"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Map counts to spatial positions.",
+        "Animate a continuous beat marker.",
+        "Test a silent dance sequence."
+      ]
+    },
+    {
+      "id": "idea-inclusive-dice",
+      "title": "Inclusive Dice",
+      "problem": "Small dice faces are hard to read.",
+      "outcome": "A large-print talking dice roller.",
+      "skills": [
+        "JavaScript",
+        "Typography"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Design distinct numeral faces.",
+        "Add spoken roll results.",
+        "Verify keyboard rerolls."
+      ]
+    }
+  ]
+}

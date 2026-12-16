@@ -1,0 +1,597 @@
+/* Dashboard only */
+.hero .sky {
+  opacity: 0.85;
+}
+.hero h1 {
+  font-size: clamp(42px, 4.85vw, 81px);
+  line-height: 1.15;
+}
+.wordSlot {
+  display: inline-block;
+  height: 1.26em;
+  line-height: 1.26;
+  vertical-align: bottom;
+  position: relative;
+  top: 0.055em;
+  overflow: hidden;
+  color: var(--accent);
+}
+.wordTrack {
+  display: block;
+  height: 100%;
+  transition: transform 0.45s cubic-bezier(0.6, 0, 0.3, 1);
+}
+.wordTrack span {
+  display: block;
+  height: 100%;
+  text-align: center;
+  padding: 0 0.03em;
+}
+.signed {
+  position: relative;
+}
+.signed svg {
+  width: 98%;
+  position: absolute;
+  left: 0;
+  bottom: -0.14em;
+  overflow: visible;
+}
+.signed path {
+  stroke: var(--accent);
+  stroke-width: 5;
+  stroke-linecap: round;
+  fill: none;
+  stroke-dasharray: 1;
+  animation: ink 1.4s 0.7s cubic-bezier(0.6, 0.1, 0.2, 1) backwards;
+}
+@keyframes ink {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+.roleLayout {
+  display: grid;
+  grid-template-columns: 0.94fr 1.06fr;
+  gap: 24px;
+  align-items: start;
+}
+.chooser .roles {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.chooser .role {
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease;
+  padding: 19px 20px;
+  min-height: 172px;
+  scroll-margin-top: 96px;
+  background: var(--panel);
+  border-color: var(--line);
+}
+.chooser .role[aria-selected='true'],
+.chooser .role:hover {
+  background: var(--bg);
+  border-color: var(--shade);
+}
+.chooser .role[aria-selected='true'] {
+  box-shadow: inset 0 0 0 1px var(--shade);
+}
+.role .choiceTick {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  margin: 0;
+  color: var(--ink);
+  border: 1px solid var(--edge);
+}
+.role[aria-selected='true'] .choiceTick {
+  color: var(--on-orange);
+  background: var(--shade);
+  border-color: var(--shade);
+}
+.chooser .roleArt {
+  width: 68px;
+  height: 58px;
+  margin: 0 0 12px -4px;
+}
+#roleTask {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  align-self: stretch;
+  border-radius: 20px;
+  padding: clamp(24px, 2.3vw, 40px);
+  display: grid;
+  align-items: center;
+}
+.taskIntro {
+  animation: panelRise 0.5s ease both;
+}
+.introHeader {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.introHeader p,
+.guideStep strong {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--hover);
+}
+.introHeader h3 {
+  font-size: clamp(21px, 2vw, 32px);
+  margin-top: 4px;
+  text-wrap: balance;
+}
+.drawIcon {
+  display: grid;
+  place-items: center;
+  width: 66px;
+  height: 66px;
+  flex: none;
+  background: var(--tint);
+  color: var(--hover);
+  border-radius: 16px;
+}
+.drawIcon svg > * {
+  stroke-dasharray: 1;
+  animation: ink 1.1s cubic-bezier(0.6, 0.1, 0.2, 1) both;
+}
+.taskIntro ol {
+  display: grid;
+  gap: 13px;
+  list-style: none;
+  padding: 0;
+  margin: 25px 0 27px;
+  counter-reset: item;
+}
+.taskIntro li {
+  counter-increment: item;
+  display: flex;
+  align-items: baseline;
+  color: var(--ink);
+  gap: 12px;
+  animation: taskEnter 0.5s ease both;
+}
+.taskIntro li:before {
+  content: counter(item);
+  font-weight: 700;
+  color: var(--hover);
+  background: var(--tint);
+  border-radius: 50%;
+  font-size: 12px;
+  line-height: 24px;
+  text-align: center;
+  width: 24px;
+  flex: none;
+}
+.taskIntro .primary {
+  background: var(--accent);
+  min-height: 46px;
+  padding: 0 19px;
+}
+.taskIntro .primary:hover {
+  background: var(--hover);
+}
+
+@keyframes panelRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes taskEnter {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+}
+
+.guide {
+  height: 460vh;
+  background: var(--canvas);
+  color: var(--ink);
+}
+.guideStage {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: grid;
+  align-items: center;
+  padding-top: 76px;
+}
+.guideGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6%;
+}
+.pathChart {
+  width: 100%;
+  max-height: 80vh;
+  overflow: visible;
+}
+.pathChart .stop circle {
+  fill: var(--tint);
+  stroke: var(--edge);
+  stroke-width: 2;
+  transition:
+    fill 0.3s,
+    stroke 0.3s;
+}
+.pathChart g.reached circle {
+  fill: var(--accent);
+  stroke: var(--hover);
+}
+.pathChart text {
+  font-weight: 800;
+  font-size: 20px;
+  fill: var(--soft);
+  transition: fill 0.3s;
+}
+.pathChart .reached text {
+  fill: var(--on-orange);
+}
+.traveller {
+  filter: drop-shadow(0 0 8px var(--accent));
+  pointer-events: none;
+}
+.instructions {
+  max-width: 535px;
+}
+.instructions h2 {
+  font-size: 15px;
+  letter-spacing: 0;
+  border-radius: 40px;
+  border: 1px solid var(--edge);
+  display: inline-block;
+  padding: 9px 16px;
+  margin-bottom: 36px;
+}
+.stepStack {
+  display: grid;
+}
+.guideStep {
+  grid-area: 1/1;
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+}
+.guideStep[aria-hidden='true'] {
+  opacity: 0;
+  transform: translateY(30px);
+  pointer-events: none;
+  user-select: none;
+}
+.guideStep h3 {
+  font-size: clamp(32px, 4vw, 65px);
+  line-height: 1.13;
+  margin: 13px 0 20px;
+}
+.guideStep p {
+  color: var(--soft);
+  font-size: clamp(16px, 1.22vw, 19px);
+  max-width: 48ch;
+}
+.dashes {
+  display: flex;
+  margin: 30px 0 15px;
+}
+.dashes button {
+  display: grid;
+  place-items: center;
+  padding-inline: 4px;
+  height: 44px;
+}
+.dashes button:before {
+  content: '';
+  background: var(--edge);
+  border-radius: 8px;
+  width: 36px;
+  height: 5px;
+  transition:
+    width 0.3s ease,
+    background-color 0.3s;
+}
+.dashes button[aria-current]:before {
+  background: var(--accent);
+  width: 58px;
+}
+.guideBrowse {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--hover);
+  font-weight: 650;
+  font-size: 15px;
+  min-height: 44px;
+}
+.guideBrowse:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1060px) {
+  .roleLayout {
+    gap: 16px;
+  }
+  .chooser .role {
+    padding: 16px;
+    min-height: 155px;
+  }
+  .taskIntro li {
+    font-size: 14px;
+  }
+  .drawIcon {
+    width: 52px;
+    height: 52px;
+  }
+}
+@media (max-width: 900px) {
+  .roleLayout {
+    grid-template-columns: 1fr;
+  }
+  .chooser .role {
+    min-height: 0;
+  }
+  .chooser .roleArt {
+    height: 50px;
+    width: 59px;
+  }
+  .hero h1 {
+    font-size: 5.4vw;
+  }
+}
+@media (max-width: 710px) {
+  .hero h1 {
+    font-size: min(9.65vw, 55px);
+  }
+  .heroInner {
+    text-align: center;
+  }
+  .heroActions {
+    justify-content: center;
+  }
+  .chooser .roles {
+    gap: 11px;
+  }
+  .role .choiceTick {
+    top: 12px;
+    right: 12px;
+    width: 19px;
+    height: 19px;
+  }
+  .chooser .role {
+    padding: 14px;
+  }
+  #roleTask {
+    padding: 22px;
+  }
+  .introHeader {
+    gap: 13px;
+  }
+  .introHeader p {
+    font-size: 11px;
+  }
+  .taskIntro ol {
+    margin: 20px 0;
+  }
+  .taskIntro .primary {
+    width: 100%;
+  }
+  .guideGrid {
+    grid-template-columns: 1fr;
+    gap: 2svh;
+  }
+  .pathChart {
+    max-height: 44svh;
+  }
+  .instructions h2 {
+    margin-bottom: 20px;
+    font-size: 13px;
+    padding: 7px 13px;
+  }
+  .guideStep h3 {
+    margin: 9px 0 13px;
+  }
+  .guideStep p {
+    font-size: 15px;
+  }
+  .dashes {
+    margin: 12px 0 0;
+  }
+  .guideStage {
+    height: 100svh;
+    padding-top: 65px;
+  }
+}
+@media (max-height: 710px) {
+  .pathChart {
+    max-height: min(33svh, calc(100svh - 398px));
+  }
+  .guideStep h3 {
+    font-size: 29px;
+    margin: 6px 0;
+  }
+  .instructions h2 {
+    margin-bottom: 10px;
+  }
+  .dashes {
+    margin: 0;
+  }
+  .guideStep p {
+    font-size: 14px;
+  }
+}
+.guide.simple {
+  height: auto;
+  padding: 60px 0;
+}
+.simple .guideStage {
+  height: auto;
+  position: static;
+  padding-top: 0;
+}
+.simple .guideGrid {
+  display: block;
+}
+.simple .instructions {
+  max-width: 715px;
+}
+.simple .stepStack {
+  gap: 28px;
+  margin-bottom: 25px;
+}
+.simple .guideStep {
+  grid-area: auto;
+}
+.simple .guideStep h3 {
+  font-size: 27px;
+  margin: 6px 0;
+}
+.simple .guideStep p {
+  max-width: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero *,
+  .chooser *,
+  .guide * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .chooser .role:hover {
+    transform: none;
+  }
+}
+/* Keep the guide reachable by touch and keyboard during the pinned scroll. */
+.top:has(a[href='#/dashboard'][aria-current]) {
+  position: sticky;
+  top: 0;
+  background: #faf9f6f5;
+  border-bottom-color: #e8e4de;
+  backdrop-filter: blur(14px);
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .top:has(a[href='#/dashboard'][aria-current])::before {
+      content: '';
+      position: absolute;
+      inset: 0 0 auto;
+      height: 3px;
+      background: var(--accent);
+      transform-origin: left;
+      animation: pageProgress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+@keyframes pageProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+#chooseRole > span {
+  display: inline-block;
+  vertical-align: bottom;
+  overflow: hidden;
+}
+#chooseRole > span > span {
+  display: block;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #chooseRole.revealed > span > span {
+    animation: titleUp 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+}
+@keyframes titleUp {
+  from {
+    transform: translateY(105%);
+  }
+}
+@media (max-height: 540px) {
+  .top:has(a[href='#/dashboard'][aria-current]) {
+    position: relative;
+  }
+}
+
+/* Final invitation after How It Works */
+.closing {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(84px, 13vw, 194px);
+  text-align: center;
+}
+.closing .primary {
+  width: fit-content;
+  min-height: 52px;
+  margin: clamp(26px, 3vw, 46px) auto 0;
+  padding-inline: 24px;
+}
+.typewriter {
+  font: 760 clamp(23px, 7.35vw, 94px)/1.15 var(--display);
+  letter-spacing: -0.036em;
+  word-spacing: 0.065em;
+}
+.typeLine {
+  display: block;
+  white-space: pre;
+}
+.typeLine:last-child {
+  color: var(--accent);
+}
+.glyph {
+  position: relative;
+  opacity: 0;
+}
+.typing .glyph::after {
+  content: '';
+  position: absolute;
+  left: 100%;
+  height: 0.93em;
+  bottom: 0.1em;
+  width: 0.055em;
+  background: var(--accent);
+  opacity: 0;
+  animation: advanceCaret var(--beat) step-end calc(var(--order) * var(--beat));
+}
+.typing .typeLine:last-child .glyph:last-child::after {
+  left: 107%;
+  animation-name: caret;
+  animation-duration: 0.86s;
+  animation-iteration-count: 3;
+}
+@keyframes advanceCaret {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes caret {
+  from {
+    opacity: 1;
+  }
+  58% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .typewriter .glyph {
+    opacity: 1 !important;
+  }
+  .typing .glyph::after {
+    animation: none;
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "category": "AI/ML",
+  "ideas": [
+    {
+      "id": "idea-sketch-search",
+      "title": "Sketch Search",
+      "problem": "Artists lose drawings in large folders.",
+      "outcome": "A visual search index for hand sketches.",
+      "skills": [
+        "Python",
+        "Illustration"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Group forty original doodles.",
+        "Index shape embeddings.",
+        "Measure top-five retrieval."
+      ]
+    },
+    {
+      "id": "idea-mood-mixer",
+      "title": "Mood Mixer",
+      "problem": "Playlists clash with scene tone.",
+      "outcome": "A music mood classifier for short loops.",
+      "skills": [
+        "Audio ML",
+        "Music curation"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Label original audio loops.",
+        "Extract tempo and energy.",
+        "Review ambiguous predictions."
+      ]
+    },
+    {
+      "id": "idea-return-reason-miner",
+      "title": "Return Reason Miner",
+      "problem": "Shops miss recurring return causes.",
+      "outcome": "A topic map of mock return comments.",
+      "skills": [
+        "NLP",
+        "Qualitative research"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Draft diverse return notes.",
+        "Cluster comment vectors.",
+        "Name and audit themes."
+      ]
+    },
+    {
+      "id": "idea-paper-trail-ocr",
+      "title": "Paper Trail OCR",
+      "problem": "Handwritten tallies take hours to type.",
+      "outcome": "A digit recognizer with uncertainty review.",
+      "skills": [
+        "Computer vision",
+        "Annotation"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Draw a digit dataset.",
+        "Train a compact classifier.",
+        "Route uncertain digits for review."
+      ]
+    },
+    {
+      "id": "idea-fruit-sort-studio",
+      "title": "Fruit Sort Studio",
+      "problem": "Packers disagree on fruit color.",
+      "outcome": "A photo sorter for fruit color bands.",
+      "skills": [
+        "Python",
+        "Photography"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Photograph fruit under varied light.",
+        "Fit a color classifier.",
+        "Review lighting errors."
+      ]
+    },
+    {
+      "id": "idea-tag-thread",
+      "title": "Tag Thread",
+      "problem": "Writers forget article keywords.",
+      "outcome": "A keyword suggester for short essays.",
+      "skills": [
+        "NLP",
+        "Editing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Mark keywords in ten essays.",
+        "Rank terms by frequency weights.",
+        "Compare suggestions with editors."
+      ]
+    },
+    {
+      "id": "idea-demand-drift",
+      "title": "Demand Drift",
+      "problem": "Cafés overprepare slow sellers.",
+      "outcome": "A daily pastry demand forecaster.",
+      "skills": [
+        "Forecasting",
+        "Menu planning"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Simulate daily pastry sales.",
+        "Compare lag and seasonal models.",
+        "Backtest a holiday week."
+      ]
+    },
+    {
+      "id": "idea-chatter-trim",
+      "title": "Chatter Trim",
+      "problem": "Meeting notes contain filler phrases.",
+      "outcome": "A transcript cleanup tool with undo.",
+      "skills": [
+        "Text classification",
+        "Transcription"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Annotate filler examples.",
+        "Predict removable phrases.",
+        "Audit lost meaning."
+      ]
+    },
+    {
+      "id": "idea-leaf-silhouette",
+      "title": "Leaf Silhouette",
+      "problem": "Students confuse similar tree leaves.",
+      "outcome": "A leaf shape matching gallery.",
+      "skills": [
+        "Computer vision",
+        "Botany"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Trace leaf contours.",
+        "Extract shape descriptors.",
+        "Check matches on rotated leaves."
+      ]
+    },
+    {
+      "id": "idea-style-neighbor",
+      "title": "Style Neighbor",
+      "problem": "Designers struggle to match icons.",
+      "outcome": "A recommender for stylistically similar symbols.",
+      "skills": [
+        "Embeddings",
+        "Graphic design"
+      ],
+      "hours": 21,
+      "level": "Advanced",
+      "steps": [
+        "Draw three icon families.",
+        "Index visual similarities.",
+        "Rank results against designer picks."
+      ]
+    },
+    {
+      "id": "idea-pet-sound-atlas",
+      "title": "Pet Sound Atlas",
+      "problem": "Recordings hide rare animal calls.",
+      "outcome": "A labeled sound event timeline.",
+      "skills": [
+        "Python",
+        "Audio editing"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Segment voluntary pet recordings.",
+        "Train a sound detector.",
+        "Count false detections in silence."
+      ]
+    },
+    {
+      "id": "idea-mailroom-sort",
+      "title": "Mailroom Sort",
+      "problem": "Mock parcels reach wrong bins.",
+      "outcome": "A postal label routing classifier.",
+      "skills": [
+        "Python",
+        "Logistics"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Invent destination formats.",
+        "Train a text router.",
+        "Test misspelled labels."
+      ]
+    },
+    {
+      "id": "idea-story-seam",
+      "title": "Story Seam",
+      "problem": "Long drafts contain abrupt topic jumps.",
+      "outcome": "A paragraph continuity heatmap.",
+      "skills": [
+        "NLP",
+        "Story editing"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Mark deliberate scene breaks.",
+        "Score neighboring paragraph similarity.",
+        "Inspect false transitions."
+      ]
+    },
+    {
+      "id": "idea-glaze-guess",
+      "title": "Glaze Guess",
+      "problem": "Potters cannot predict fired colors.",
+      "outcome": "A glaze swatch estimator with confidence ranges.",
+      "skills": [
+        "Regression",
+        "Ceramics"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Create paired glaze records.",
+        "Fit a color regression.",
+        "Display held-out errors."
+      ]
+    },
+    {
+      "id": "idea-ticket-twins",
+      "title": "Ticket Twins",
+      "problem": "Support issues get reported repeatedly.",
+      "outcome": "A semantic matcher for duplicate bug reports.",
+      "skills": [
+        "Embeddings",
+        "QA writing"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Prepare issue pairs.",
+        "Tune a similarity threshold.",
+        "Audit false merges."
+      ]
+    },
+    {
+      "id": "idea-puzzle-difficulty-lab",
+      "title": "Puzzle Difficulty Lab",
+      "problem": "Puzzle makers misjudge solving time.",
+      "outcome": "A solve-time predictor for word grids.",
+      "skills": [
+        "Regression",
+        "Playtesting"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Collect practice grid timings.",
+        "Extract grid features.",
+        "Compare predictions with actual times."
+      ]
+    },
+    {
+      "id": "idea-news-shelf",
+      "title": "News Shelf",
+      "problem": "Readers miss small local stories.",
+      "outcome": "A balanced headline recommendation feed.",
+      "skills": [
+        "Ranking",
+        "Editorial research"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Curate fictional headlines.",
+        "Combine relevance and topic diversity.",
+        "Measure topic coverage."
+      ]
+    },
+    {
+      "id": "idea-photo-cull",
+      "title": "Photo Cull",
+      "problem": "Photographers keep blurry burst shots.",
+      "outcome": "A local blur ranking tool.",
+      "skills": [
+        "OpenCV",
+        "Photography"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Take sharp and soft photos.",
+        "Rank edge variance.",
+        "Review low-light mistakes."
+      ]
+    },
+    {
+      "id": "idea-rehearsal-meter",
+      "title": "Rehearsal Meter",
+      "problem": "Readers struggle with uneven pacing.",
+      "outcome": "A speech pause visualization with silence detection.",
+      "skills": [
+        "Audio processing",
+        "Public speaking"
+      ],
+      "hours": 11,
+      "level": "Intermediate",
+      "steps": [
+        "Record a short reading.",
+        "Detect silent intervals.",
+        "Compare pauses with punctuation."
+      ]
+    },
+    {
+      "id": "idea-thread-count-vision",
+      "title": "Thread Count Vision",
+      "problem": "Weavers miscount patterned repeats.",
+      "outcome": "An image repeat counter for woven samples.",
+      "skills": [
+        "Computer vision",
+        "Textile design"
+      ],
+      "hours": 25,
+      "level": "Advanced",
+      "steps": [
+        "Photograph repeating motifs.",
+        "Measure spatial periodicity.",
+        "Validate against manual counts."
+      ]
+    },
+    {
+      "id": "idea-review-compass",
+      "title": "Review Compass",
+      "problem": "Ratings hide conflicting opinions.",
+      "outcome": "An aspect sentiment summary for fictional reviews.",
+      "skills": [
+        "NLP",
+        "Content analysis"
+      ],
+      "hours": 19,
+      "level": "Advanced",
+      "steps": [
+        "Label opinions by feature.",
+        "Predict sentiment per feature.",
+        "Inspect mixed reviews."
+      ]
+    },
+    {
+      "id": "idea-hand-sign-canvas",
+      "title": "Hand Sign Canvas",
+      "problem": "Artists need touchless brush controls.",
+      "outcome": "A gesture-driven painting demo.",
+      "skills": [
+        "Vision ML",
+        "Interaction design"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Choose four hand poses.",
+        "Map landmarks to brush commands.",
+        "Test unintended strokes."
+      ]
+    },
+    {
+      "id": "idea-typo-orchard",
+      "title": "Typo Orchard",
+      "problem": "Search fails on small spelling errors.",
+      "outcome": "A spelling correction shortlist for product names.",
+      "skills": [
+        "Python",
+        "Copyediting"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Invent common misspellings.",
+        "Rank by edit distance.",
+        "Check rare correct names."
+      ]
+    },
+    {
+      "id": "idea-parcel-volume-model",
+      "title": "Parcel Volume Model",
+      "problem": "Packers choose oversized boxes.",
+      "outcome": "A box size recommender from item dimensions.",
+      "skills": [
+        "Decision trees",
+        "Packaging design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Mock item and box sizes.",
+        "Fit a decision tree.",
+        "Count suggestions that cannot fit."
+      ]
+    },
+    {
+      "id": "idea-poster-balance",
+      "title": "Poster Balance",
+      "problem": "Busy posters bury key messages.",
+      "outcome": "A visual saliency overlay for posters.",
+      "skills": [
+        "Computer vision",
+        "Layout design"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Design contrasting poster layouts.",
+        "Generate attention heatmaps.",
+        "Compare with viewer recall."
+      ]
+    }
+  ]
+}

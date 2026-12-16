@@ -1,0 +1,430 @@
+{
+  "category": "Games",
+  "ideas": [
+    {
+      "id": "idea-lantern-harbor",
+      "title": "Lantern Harbor",
+      "problem": "Friends need a short cooperative puzzle.",
+      "outcome": "A two-player lighthouse signaling game.",
+      "skills": [
+        "Canvas",
+        "Level design"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Design three harbor routes.",
+        "Implement alternating light signals.",
+        "Playtest a foggy crossing."
+      ]
+    },
+    {
+      "id": "idea-origami-orbit",
+      "title": "Origami Orbit",
+      "problem": "Spatial puzzles rarely reward folding.",
+      "outcome": "A paper-folding game that aligns stars.",
+      "skills": [
+        "Geometry",
+        "Illustration"
+      ],
+      "hours": 23,
+      "level": "Advanced",
+      "steps": [
+        "Draw paired star patterns.",
+        "Simulate mirrored folds.",
+        "Verify five solvable boards."
+      ]
+    },
+    {
+      "id": "idea-mushroom-mail",
+      "title": "Mushroom Mail",
+      "problem": "New players struggle with complex controls.",
+      "outcome": "A one-button forest delivery runner.",
+      "skills": [
+        "JavaScript",
+        "Character design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Sketch a mushroom courier.",
+        "Add timed hops.",
+        "Tune a short delivery route."
+      ]
+    },
+    {
+      "id": "idea-echo-orchard",
+      "title": "Echo Orchard",
+      "problem": "Audio puzzles rely on perfect pitch.",
+      "outcome": "A rhythm matching game using fruit sounds.",
+      "skills": [
+        "Web Audio",
+        "Sound design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Record four fruit taps.",
+        "Generate rhythm prompts.",
+        "Test varied timing windows."
+      ]
+    },
+    {
+      "id": "idea-railway-riddles",
+      "title": "Railway Riddles",
+      "problem": "Solo players want compact logic puzzles.",
+      "outcome": "A tile rotation railway builder.",
+      "skills": [
+        "TypeScript",
+        "Puzzle design"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Design junction pieces.",
+        "Validate connected tracks.",
+        "Test a three-stop route."
+      ]
+    },
+    {
+      "id": "idea-pocket-parliament",
+      "title": "Pocket Parliament",
+      "problem": "Negotiation games require large groups.",
+      "outcome": "A solo coalition building card game.",
+      "skills": [
+        "JavaScript",
+        "Narrative design"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Write faction priorities.",
+        "Implement proposal bargaining.",
+        "Balance competing coalitions."
+      ]
+    },
+    {
+      "id": "idea-shadow-bakery",
+      "title": "Shadow Bakery",
+      "problem": "Young players need shape matching practice.",
+      "outcome": "A cookie silhouette matching game.",
+      "skills": [
+        "SVG",
+        "Illustration"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Draw six cookie shapes.",
+        "Enable drag and rotate.",
+        "Check near-miss feedback."
+      ]
+    },
+    {
+      "id": "idea-tidepool-tactics",
+      "title": "Tidepool Tactics",
+      "problem": "Strategy games often demand long sessions.",
+      "outcome": "A six-turn tidal habitat builder.",
+      "skills": [
+        "Godot",
+        "Ecology research"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Define tide phases.",
+        "Model species placement rules.",
+        "Balance six-turn endings."
+      ]
+    },
+    {
+      "id": "idea-balloon-bureau",
+      "title": "Balloon Bureau",
+      "problem": "Families need a shared keyboard game.",
+      "outcome": "A pair-controlled balloon steering challenge.",
+      "skills": [
+        "Canvas",
+        "Playtesting"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Assign lift and steering keys.",
+        "Add wind zones.",
+        "Test tandem landings."
+      ]
+    },
+    {
+      "id": "idea-comma-caravan",
+      "title": "Comma Caravan",
+      "problem": "Writers need playful creative constraints.",
+      "outcome": "A collaborative story game with forbidden words.",
+      "skills": [
+        "React",
+        "Creative writing"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Draft word restrictions.",
+        "Implement rotating authors.",
+        "Play through a six-line story."
+      ]
+    },
+    {
+      "id": "idea-mosaic-market",
+      "title": "Mosaic Market",
+      "problem": "Trade games bury players in arithmetic.",
+      "outcome": "A visual tile barter game.",
+      "skills": [
+        "JavaScript",
+        "Graphic design"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Draw tile recipes.",
+        "Implement equal-value swaps.",
+        "Balance three market rounds."
+      ]
+    },
+    {
+      "id": "idea-cloud-shepherd",
+      "title": "Cloud Shepherd",
+      "problem": "Players want a calm untimed game.",
+      "outcome": "A wind puzzle guiding clouds over gardens.",
+      "skills": [
+        "Physics",
+        "Landscape art"
+      ],
+      "hours": 21,
+      "level": "Advanced",
+      "steps": [
+        "Sketch garden targets.",
+        "Simulate wind deflection.",
+        "Tune gentle rainfall feedback."
+      ]
+    },
+    {
+      "id": "idea-lost-frequency",
+      "title": "Lost Frequency",
+      "problem": "Mystery games require lengthy reading.",
+      "outcome": "A radio tuning mystery told through clips.",
+      "skills": [
+        "Audio APIs",
+        "Voice acting"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Script a three-part mystery.",
+        "Hide clues across frequencies.",
+        "Test clue discovery order."
+      ]
+    },
+    {
+      "id": "idea-marble-mechanic",
+      "title": "Marble Mechanic",
+      "problem": "Physics toys need fresh challenges.",
+      "outcome": "A ramp placement marble maze.",
+      "skills": [
+        "Game physics",
+        "Level design"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Draw ramp types.",
+        "Simulate rolling and collisions.",
+        "Check alternate solutions."
+      ]
+    },
+    {
+      "id": "idea-tea-house-rush",
+      "title": "Tea House Rush",
+      "problem": "Memory games frustrate slower players.",
+      "outcome": "A self-paced tea order matching board.",
+      "skills": [
+        "HTML",
+        "Illustration"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Draw ingredient cards.",
+        "Generate tea orders.",
+        "Offer optional memory hints."
+      ]
+    },
+    {
+      "id": "idea-forest-footprints",
+      "title": "Forest Footprints",
+      "problem": "Outdoor clues are hard to simulate.",
+      "outcome": "A track-following woodland deduction game.",
+      "skills": [
+        "Godot",
+        "Wildlife drawing"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Illustrate creature trails.",
+        "Create intersecting tracks.",
+        "Test deduction from partial clues."
+      ]
+    },
+    {
+      "id": "idea-minute-museum",
+      "title": "Minute Museum",
+      "problem": "Trivia games exclude visual thinkers.",
+      "outcome": "A timed art restoration spot-the-change game.",
+      "skills": [
+        "Canvas",
+        "Art direction"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Draw paired paintings.",
+        "Mark changed regions.",
+        "Adjust timing from playtests."
+      ]
+    },
+    {
+      "id": "idea-kite-string-duo",
+      "title": "Kite String Duo",
+      "problem": "Local multiplayer lacks asymmetric roles.",
+      "outcome": "A kite game splitting wind and reel controls.",
+      "skills": [
+        "Game physics",
+        "Interaction design"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Define wind and tension rules.",
+        "Link two control schemes.",
+        "Test coordinated turns."
+      ]
+    },
+    {
+      "id": "idea-postcard-maze",
+      "title": "Postcard Maze",
+      "problem": "Maze games repeat familiar routes.",
+      "outcome": "A maze generator based on postcard stamps.",
+      "skills": [
+        "Algorithms",
+        "Illustration"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Design stamp-shaped boundaries.",
+        "Generate connected passages.",
+        "Verify reachable exits."
+      ]
+    },
+    {
+      "id": "idea-colorless-court",
+      "title": "Colorless Court",
+      "problem": "Sports games rely on team colors.",
+      "outcome": "A patterned paddle volley prototype.",
+      "skills": [
+        "JavaScript",
+        "Visual testing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Design contrasting paddle patterns.",
+        "Implement bounce scoring.",
+        "Test in grayscale."
+      ]
+    },
+    {
+      "id": "idea-potion-poetry",
+      "title": "Potion Poetry",
+      "problem": "Poetry prompts rarely spark group play.",
+      "outcome": "A rhyme-powered potion mixing party game.",
+      "skills": [
+        "React",
+        "Poetry"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Curate rhyme families.",
+        "Combine ingredients through verse.",
+        "Playtest disputed rhymes."
+      ]
+    },
+    {
+      "id": "idea-clockwork-colony",
+      "title": "Clockwork Colony",
+      "problem": "Automation games overwhelm new players.",
+      "outcome": "A miniature gear-chain factory sandbox.",
+      "skills": [
+        "Simulation",
+        "Mechanical drawing"
+      ],
+      "hours": 25,
+      "level": "Advanced",
+      "steps": [
+        "Model linked gear rotation.",
+        "Power a toy conveyor.",
+        "Test jammed configurations."
+      ]
+    },
+    {
+      "id": "idea-star-ledger",
+      "title": "Star Ledger",
+      "problem": "Resource games hide long-term tradeoffs.",
+      "outcome": "A spaceship supply game with visible forecasts.",
+      "skills": [
+        "JavaScript",
+        "Economy design"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Set a five-stop itinerary.",
+        "Implement ration choices.",
+        "Balance alternate supply plans."
+      ]
+    },
+    {
+      "id": "idea-ribbon-relay",
+      "title": "Ribbon Relay",
+      "problem": "Touch games underuse two fingers.",
+      "outcome": "A dual-path ribbon tracing challenge.",
+      "skills": [
+        "Touch APIs",
+        "Motion design"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Draw paired paths.",
+        "Track simultaneous touches.",
+        "Tune crossing tolerance."
+      ]
+    },
+    {
+      "id": "idea-library-after-dark",
+      "title": "Library After Dark",
+      "problem": "Puzzle fans need printable group play.",
+      "outcome": "A browser-generated library escape kit.",
+      "skills": [
+        "Python",
+        "Story writing"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Write a shelf-code mystery.",
+        "Generate printable clue envelopes.",
+        "Run a timed team solve."
+      ]
+    }
+  ]
+}

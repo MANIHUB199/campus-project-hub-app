@@ -1,0 +1,430 @@
+{
+  "category": "Developer Tools",
+  "ideas": [
+    {
+      "id": "idea-commit-canvas",
+      "title": "Commit Canvas",
+      "problem": "Reviewers miss the change sequence.",
+      "outcome": "A visual local commit timeline.",
+      "skills": [
+        "Git",
+        "Information design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Create a sample branch history.",
+        "Draw merge paths.",
+        "Inspect one feature journey."
+      ]
+    },
+    {
+      "id": "idea-fixture-foundry",
+      "title": "Fixture Foundry",
+      "problem": "Test data is tedious to write.",
+      "outcome": "A seeded fixture generator for JSON schemas.",
+      "skills": [
+        "TypeScript",
+        "QA design"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Design a sample schema.",
+        "Generate reproducible objects.",
+        "Test optional nested fields."
+      ]
+    },
+    {
+      "id": "idea-console-confetti",
+      "title": "Console Confetti",
+      "problem": "Debug logs obscure useful messages.",
+      "outcome": "A color-independent log grouping CLI.",
+      "skills": [
+        "Python",
+        "Technical writing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Collect fictional debug lines.",
+        "Group repeated messages.",
+        "Print readable summaries."
+      ]
+    },
+    {
+      "id": "idea-token-mirror",
+      "title": "Token Mirror",
+      "problem": "Design tokens drift from CSS.",
+      "outcome": "A design variable comparison report.",
+      "skills": [
+        "Node.js",
+        "Design systems"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Draft a token manifest.",
+        "Parse CSS variables.",
+        "Report mismatches by component."
+      ]
+    },
+    {
+      "id": "idea-api-postcards",
+      "title": "API Postcards",
+      "problem": "Endpoint examples get stale.",
+      "outcome": "An example generator from local API definitions.",
+      "skills": [
+        "OpenAPI",
+        "Documentation"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Describe a fictional API.",
+        "Generate request and response pairs.",
+        "Verify examples against schemas."
+      ]
+    },
+    {
+      "id": "idea-time-warp-harness",
+      "title": "Time Warp Harness",
+      "problem": "Date bugs are hard to repeat.",
+      "outcome": "A controllable test clock library.",
+      "skills": [
+        "JavaScript",
+        "Test planning"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "List tricky date transitions.",
+        "Implement freeze and advance controls.",
+        "Replay a leap day."
+      ]
+    },
+    {
+      "id": "idea-folder-atlas",
+      "title": "Folder Atlas",
+      "problem": "New contributors get lost in source trees.",
+      "outcome": "A navigable module dependency diagram.",
+      "skills": [
+        "AST parsing",
+        "Diagramming"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Build a toy module tree.",
+        "Extract import relationships.",
+        "Highlight circular references."
+      ]
+    },
+    {
+      "id": "idea-changelog-loom",
+      "title": "Changelog Loom",
+      "problem": "Releases omit user-facing changes.",
+      "outcome": "A release note composer from tagged entries.",
+      "skills": [
+        "Python",
+        "Editing"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Define change labels.",
+        "Group entries by impact.",
+        "Render a Markdown release."
+      ]
+    },
+    {
+      "id": "idea-payload-diet",
+      "title": "Payload Diet",
+      "problem": "Large JSON responses slow previews.",
+      "outcome": "A field-level byte cost analyzer.",
+      "skills": [
+        "JavaScript",
+        "Visualization"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Create nested example responses.",
+        "Calculate encoded field sizes.",
+        "Rank heavy branches."
+      ]
+    },
+    {
+      "id": "idea-lint-lens",
+      "title": "Lint Lens",
+      "problem": "Teams misunderstand lint rules.",
+      "outcome": "A before-and-after lint explainer gallery.",
+      "skills": [
+        "JavaScript",
+        "Technical writing"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Select six style rules.",
+        "Generate corrected snippets.",
+        "Compare rule explanations."
+      ]
+    },
+    {
+      "id": "idea-mock-stream",
+      "title": "Mock Stream",
+      "problem": "Real-time UIs need repeatable events.",
+      "outcome": "A configurable local event playback server.",
+      "skills": [
+        "Node.js",
+        "QA research"
+      ],
+      "hours": 19,
+      "level": "Advanced",
+      "steps": [
+        "Record synthetic event sequences.",
+        "Replay with adjustable delays.",
+        "Test out-of-order delivery."
+      ]
+    },
+    {
+      "id": "idea-readme-radar",
+      "title": "Readme Radar",
+      "problem": "Setup instructions miss prerequisites.",
+      "outcome": "A documentation checklist CLI.",
+      "skills": [
+        "Python",
+        "Copyediting"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Define setup section criteria.",
+        "Scan sample Markdown files.",
+        "Report missing instructions."
+      ]
+    },
+    {
+      "id": "idea-schema-diary",
+      "title": "Schema Diary",
+      "problem": "Data changes break old fixtures.",
+      "outcome": "A versioned JSON migration sandbox.",
+      "skills": [
+        "TypeScript",
+        "QA planning"
+      ],
+      "hours": 22,
+      "level": "Advanced",
+      "steps": [
+        "Model three schema versions.",
+        "Write reversible transformations.",
+        "Round-trip sample records."
+      ]
+    },
+    {
+      "id": "idea-shortcut-scout",
+      "title": "Shortcut Scout",
+      "problem": "Editor commands share shortcuts.",
+      "outcome": "A keybinding conflict visualizer.",
+      "skills": [
+        "JavaScript",
+        "UX design"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Parse sample keyboard bindings.",
+        "Group by command context.",
+        "Flag ambiguous combinations."
+      ]
+    },
+    {
+      "id": "idea-stack-story",
+      "title": "Stack Story",
+      "problem": "Nested errors hide their origin.",
+      "outcome": "A readable local exception chain viewer.",
+      "skills": [
+        "Python",
+        "Technical editing"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Create nested exception examples.",
+        "Link causes across frames.",
+        "Collapse repeated trace sections."
+      ]
+    },
+    {
+      "id": "idea-css-specificity-arena",
+      "title": "CSS Specificity Arena",
+      "problem": "Developers struggle with style precedence.",
+      "outcome": "An interactive selector comparison tool.",
+      "skills": [
+        "CSS",
+        "Visual explanation"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Collect competing style rules.",
+        "Compute selector weights.",
+        "Compare predictions with browser output."
+      ]
+    },
+    {
+      "id": "idea-test-shard-planner",
+      "title": "Test Shard Planner",
+      "problem": "Slow tests dominate parallel runs.",
+      "outcome": "A duration-aware suite partitioner.",
+      "skills": [
+        "Algorithms",
+        "Performance testing"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Create test timing histories.",
+        "Balance cases across workers.",
+        "Compare completion times."
+      ]
+    },
+    {
+      "id": "idea-branch-captioner",
+      "title": "Branch Captioner",
+      "problem": "Branch names lack task context.",
+      "outcome": "A local branch naming assistant.",
+      "skills": [
+        "Shell scripting",
+        "UX writing"
+      ],
+      "hours": 5,
+      "level": "Beginner",
+      "steps": [
+        "Define naming conventions.",
+        "Convert task titles to slugs.",
+        "Handle punctuation and duplicates."
+      ]
+    },
+    {
+      "id": "idea-locale-snapshot",
+      "title": "Locale Snapshot",
+      "problem": "Translated strings break layouts.",
+      "outcome": "A pseudo-localization preview tool.",
+      "skills": [
+        "React",
+        "Localization"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Collect interface strings.",
+        "Expand text and add accents.",
+        "Capture overflow cases."
+      ]
+    },
+    {
+      "id": "idea-patch-basket",
+      "title": "Patch Basket",
+      "problem": "Unrelated edits clutter code reviews.",
+      "outcome": "A draft change organizer for text diffs.",
+      "skills": [
+        "Diff parsing",
+        "Developer research"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Create mixed-purpose diffs.",
+        "Group hunks by intent.",
+        "Export independent patch previews."
+      ]
+    },
+    {
+      "id": "idea-color-logbook",
+      "title": "Color Logbook",
+      "problem": "Terminal palettes obscure important text.",
+      "outcome": "A terminal theme swatch printer.",
+      "skills": [
+        "Python",
+        "Color design"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Collect sample ANSI colors.",
+        "Render foreground pairs.",
+        "Label low-visibility combinations."
+      ]
+    },
+    {
+      "id": "idea-dependency-diet",
+      "title": "Dependency Diet",
+      "problem": "Unused imports bloat small apps.",
+      "outcome": "A static unused dependency report.",
+      "skills": [
+        "AST parsing",
+        "Research"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Prepare a toy package manifest.",
+        "Trace imported package names.",
+        "Review dynamic import exceptions."
+      ]
+    },
+    {
+      "id": "idea-csv-first-aid",
+      "title": "CSV First Aid",
+      "problem": "Spreadsheet exports break parsers.",
+      "outcome": "A delimited file diagnostic preview.",
+      "skills": [
+        "Python",
+        "Data QA"
+      ],
+      "hours": 9,
+      "level": "Intermediate",
+      "steps": [
+        "Produce malformed sample rows.",
+        "Detect inconsistent delimiters.",
+        "Preview corrected columns."
+      ]
+    },
+    {
+      "id": "idea-snippet-stitch",
+      "title": "Snippet Stitch",
+      "problem": "Docs and code examples diverge.",
+      "outcome": "A named snippet insertion utility.",
+      "skills": [
+        "Node.js",
+        "Documentation"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Mark example regions.",
+        "Insert snippets into Markdown.",
+        "Check repeat runs for drift."
+      ]
+    },
+    {
+      "id": "idea-responsive-ruler",
+      "title": "Responsive Ruler",
+      "problem": "Layout changes go unnoticed.",
+      "outcome": "A viewport screenshot comparison strip.",
+      "skills": [
+        "Playwright",
+        "Visual testing"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Choose four viewport widths.",
+        "Capture a demo component.",
+        "Annotate layout breakpoints."
+      ]
+    }
+  ]
+}

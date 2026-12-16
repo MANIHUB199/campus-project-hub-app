@@ -1,0 +1,430 @@
+{
+  "category": "Cloud & DevOps",
+  "ideas": [
+    {
+      "id": "idea-release-lantern",
+      "title": "Release Lantern",
+      "problem": "Teams miss broken build stages.",
+      "outcome": "A local pipeline status wall.",
+      "skills": [
+        "Docker",
+        "Information design"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Model three build stages.",
+        "Read simulated job events.",
+        "Display the failing stage."
+      ]
+    },
+    {
+      "id": "idea-cold-start-lab",
+      "title": "Cold Start Lab",
+      "problem": "Startup delays surprise developers.",
+      "outcome": "A container launch benchmark report.",
+      "skills": [
+        "Docker",
+        "Experiment design"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Prepare two sample images.",
+        "Measure repeated launch times.",
+        "Compare warm and cold runs."
+      ]
+    },
+    {
+      "id": "idea-budget-sandbox",
+      "title": "Budget Sandbox",
+      "problem": "Teams underestimate cloud usage.",
+      "outcome": "A fictional infrastructure cost simulator.",
+      "skills": [
+        "Python",
+        "Spreadsheet modeling"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Set fictional unit prices.",
+        "Calculate monthly resource use.",
+        "Compare two traffic scenarios."
+      ]
+    },
+    {
+      "id": "idea-rollback-rehearsal",
+      "title": "Rollback Rehearsal",
+      "problem": "Teams forget release recovery steps.",
+      "outcome": "A local reversible release demo with runbook.",
+      "skills": [
+        "Docker",
+        "Technical writing"
+      ],
+      "hours": 21,
+      "level": "Advanced",
+      "steps": [
+        "Prepare two toy releases.",
+        "Switch versions behind a local router.",
+        "Rehearse restoring the prior version."
+      ]
+    },
+    {
+      "id": "idea-log-retention-lab",
+      "title": "Log Retention Lab",
+      "problem": "Old logs consume disk space.",
+      "outcome": "A retention policy simulator with storage curves.",
+      "skills": [
+        "Python",
+        "Data visualization"
+      ],
+      "hours": 9,
+      "level": "Intermediate",
+      "steps": [
+        "Generate sample log metadata.",
+        "Simulate age-based retention.",
+        "Compare projected disk use."
+      ]
+    },
+    {
+      "id": "idea-service-constellation",
+      "title": "Service Constellation",
+      "problem": "Small outages have unclear impact.",
+      "outcome": "An interactive service dependency map.",
+      "skills": [
+        "Graph theory",
+        "Incident planning"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Define a fictional service stack.",
+        "Trace downstream dependencies.",
+        "Model a queue outage."
+      ]
+    },
+    {
+      "id": "idea-backup-postcard",
+      "title": "Backup Postcard",
+      "problem": "Teams rarely practice data restoration.",
+      "outcome": "A sandbox backup and restore checklist.",
+      "skills": [
+        "SQLite",
+        "QA planning"
+      ],
+      "hours": 14,
+      "level": "Intermediate",
+      "steps": [
+        "Create a fictional inventory database.",
+        "Snapshot into a separate test folder.",
+        "Compare restored record totals."
+      ]
+    },
+    {
+      "id": "idea-traffic-twin",
+      "title": "Traffic Twin",
+      "problem": "Capacity changes are hard to explain.",
+      "outcome": "An autoscaling simulator with animated replicas.",
+      "skills": [
+        "React",
+        "Operations research"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Sketch a demand curve.",
+        "Implement scaling thresholds.",
+        "Compare cooldown policies."
+      ]
+    },
+    {
+      "id": "idea-build-pantry",
+      "title": "Build Pantry",
+      "problem": "Repeated builds waste computation.",
+      "outcome": "A build cache hit-rate experiment.",
+      "skills": [
+        "Node.js",
+        "Measurement"
+      ],
+      "hours": 16,
+      "level": "Intermediate",
+      "steps": [
+        "Create a toy build pipeline.",
+        "Cache unchanged inputs.",
+        "Measure incremental rebuild gains."
+      ]
+    },
+    {
+      "id": "idea-region-relay",
+      "title": "Region Relay",
+      "problem": "Latency varies across locations.",
+      "outcome": "A mock region routing visualizer.",
+      "skills": [
+        "JavaScript",
+        "Cartography"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Define synthetic regional delays.",
+        "Route sample requests by latency.",
+        "Visualize a regional slowdown."
+      ]
+    },
+    {
+      "id": "idea-maintenance-messenger",
+      "title": "Maintenance Messenger",
+      "problem": "Status updates confuse nontechnical users.",
+      "outcome": "A maintenance notice page generator.",
+      "skills": [
+        "HTML",
+        "UX writing"
+      ],
+      "hours": 6,
+      "level": "Beginner",
+      "steps": [
+        "Draft planned downtime messages.",
+        "Generate time-localized notices.",
+        "Preview the completion state."
+      ]
+    },
+    {
+      "id": "idea-environment-mirror",
+      "title": "Environment Mirror",
+      "problem": "Local settings differ across machines.",
+      "outcome": "A configuration comparison tool for dummy values.",
+      "skills": [
+        "Python",
+        "Documentation"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Define example configuration keys.",
+        "Compare development and staging fixtures.",
+        "Explain missing values."
+      ]
+    },
+    {
+      "id": "idea-retry-rhythm",
+      "title": "Retry Rhythm",
+      "problem": "Repeated retries overload busy services.",
+      "outcome": "A local backoff visualization sandbox.",
+      "skills": [
+        "Simulation",
+        "Charts"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Simulate temporary service errors.",
+        "Compare fixed and jittered delays.",
+        "Plot concurrent retries."
+      ]
+    },
+    {
+      "id": "idea-artifact-attic",
+      "title": "Artifact Attic",
+      "problem": "Build archives grow without oversight.",
+      "outcome": "An artifact size inventory by release.",
+      "skills": [
+        "Shell scripting",
+        "Reporting"
+      ],
+      "hours": 7,
+      "level": "Beginner",
+      "steps": [
+        "Create sample archive metadata.",
+        "Group sizes by release.",
+        "Rank storage contributors."
+      ]
+    },
+    {
+      "id": "idea-queue-post-office",
+      "title": "Queue Post Office",
+      "problem": "Background jobs pile up unpredictably.",
+      "outcome": "A worker queue simulator with wait charts.",
+      "skills": [
+        "Python",
+        "Operations analysis"
+      ],
+      "hours": 18,
+      "level": "Intermediate",
+      "steps": [
+        "Generate bursty job arrivals.",
+        "Model worker processing rates.",
+        "Compare queue limits."
+      ]
+    },
+    {
+      "id": "idea-trace-tapestry",
+      "title": "Trace Tapestry",
+      "problem": "Requests disappear across services.",
+      "outcome": "A distributed trace viewer for local spans.",
+      "skills": [
+        "OpenTelemetry",
+        "Visual design"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Instrument two toy services.",
+        "Join spans by trace ID.",
+        "Spot a delayed operation."
+      ]
+    },
+    {
+      "id": "idea-canary-dial",
+      "title": "Canary Dial",
+      "problem": "Full releases expose everyone to defects.",
+      "outcome": "A local staged rollout controller.",
+      "skills": [
+        "Docker",
+        "QA testing"
+      ],
+      "hours": 24,
+      "level": "Advanced",
+      "steps": [
+        "Run two mock versions.",
+        "Split traffic by percentage.",
+        "Pause rollout on simulated errors."
+      ]
+    },
+    {
+      "id": "idea-on-call-mosaic",
+      "title": "On-Call Mosaic",
+      "problem": "Time zones leave support gaps.",
+      "outcome": "A coverage planner with handoff summaries.",
+      "skills": [
+        "Python",
+        "Team coordination"
+      ],
+      "hours": 12,
+      "level": "Intermediate",
+      "steps": [
+        "Invent rotating availability.",
+        "Find uncovered hours.",
+        "Produce handoff cards."
+      ]
+    },
+    {
+      "id": "idea-container-closet",
+      "title": "Container Closet",
+      "problem": "Developers cannot explain large images.",
+      "outcome": "A layer size breakdown for a sample image.",
+      "skills": [
+        "Docker",
+        "Visualization"
+      ],
+      "hours": 10,
+      "level": "Intermediate",
+      "steps": [
+        "Create a small layered image.",
+        "Measure per-layer contributions.",
+        "Compare a leaner build."
+      ]
+    },
+    {
+      "id": "idea-reliability-notebook",
+      "title": "Reliability Notebook",
+      "problem": "Average uptime hides bad days.",
+      "outcome": "A service objective calculator for mock logs.",
+      "skills": [
+        "SQL",
+        "Data storytelling"
+      ],
+      "hours": 13,
+      "level": "Intermediate",
+      "steps": [
+        "Define a fictional service target.",
+        "Calculate daily success ratios.",
+        "Plot remaining error allowance."
+      ]
+    },
+    {
+      "id": "idea-preview-parcel",
+      "title": "Preview Parcel",
+      "problem": "Reviewers cannot reproduce UI states.",
+      "outcome": "A local branch preview bundle builder.",
+      "skills": [
+        "Vite",
+        "QA documentation"
+      ],
+      "hours": 17,
+      "level": "Intermediate",
+      "steps": [
+        "Prepare sample UI states.",
+        "Package independent static previews.",
+        "Verify each preview offline."
+      ]
+    },
+    {
+      "id": "idea-scheduled-task-clock",
+      "title": "Scheduled Task Clock",
+      "problem": "Recurring jobs collide at midnight.",
+      "outcome": "A cron schedule overlap viewer.",
+      "skills": [
+        "JavaScript",
+        "Interface design"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Define sample job durations.",
+        "Expand schedules into intervals.",
+        "Highlight overlapping windows."
+      ]
+    },
+    {
+      "id": "idea-storage-class-picker",
+      "title": "Storage Class Picker",
+      "problem": "Teams overpay for rarely read files.",
+      "outcome": "An archive tier decision worksheet.",
+      "skills": [
+        "Python",
+        "Cost modeling"
+      ],
+      "hours": 8,
+      "level": "Beginner",
+      "steps": [
+        "Invent three storage tiers.",
+        "Model read and storage costs.",
+        "Find break-even access frequency."
+      ]
+    },
+    {
+      "id": "idea-feature-flag-theater",
+      "title": "Feature Flag Theater",
+      "problem": "Switch combinations break navigation.",
+      "outcome": "A local flag matrix test runner.",
+      "skills": [
+        "Playwright",
+        "Test design"
+      ],
+      "hours": 20,
+      "level": "Advanced",
+      "steps": [
+        "Define three fictional flags.",
+        "Generate route combinations.",
+        "Capture inconsistent navigation states."
+      ]
+    },
+    {
+      "id": "idea-incident-replay",
+      "title": "Incident Replay",
+      "problem": "Retrospectives lose event order.",
+      "outcome": "A scrub-through incident timeline from mock logs.",
+      "skills": [
+        "React",
+        "Facilitation"
+      ],
+      "hours": 15,
+      "level": "Intermediate",
+      "steps": [
+        "Draft a service interruption.",
+        "Align events across clocks.",
+        "Replay response decisions."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+.macIntro,
+.top:has(a[href='#/dashboard'][aria-current]) {
+  --canvas: #faf9f6;
+  --ink: #1c1b19;
+  --soft: #49433e;
+  --muted: #5d5852;
+  --panel: #fff;
+  --accent: #bc460c;
+  color-scheme: light;
+}
+.top:has(a[href='#/dashboard'][aria-current]) .profile {
+  border-color: #dedad4;
+}
+.top:has(a[href='#/dashboard'][aria-current]) .avatar {
+  background: #ffe5d1;
+  color: #8d3308;
+}
+.top:has(a[href='#/dashboard'][aria-current]) :is(.square:hover, nav a:hover, nav.open a[aria-current]) {
+  background: #f2eee8;
+}
+.top:has(a[href='#/dashboard'][aria-current]) :focus-visible {
+  outline-color: var(--accent);
+}
+.macIntro .heroActions .primary {
+  background: var(--ink);
+  color: white;
+  border: 1px solid var(--ink);
+  box-shadow: 0 4px 12px #2e1b1017;
+}
+.macIntro .heroActions .primary:hover {
+  background: #393431;
+}
+.macIntro .heroActions .secondary {
+  background: #fff;
+  border: 1px solid #d3cec6;
+  color: var(--ink);
+}
+.macIntro .heroActions .secondary:hover {
+  background: #f4f1ec;
+  border-color: #999087;
+}
+.macIntro {
+  --case: min(57vw, max(510px, 76svh), 750px);
+  background: var(--canvas);
+  color: var(--ink);
+  overflow: clip;
+  padding: clamp(34px, 6svh, 78px) 0 clamp(32px, 5vw, 80px);
+  text-align: center;
+}
+.macCopy {
+  padding-inline: 18px;
+}
+.macCopy h1 {
+  font: 740 clamp(39px, 4.9vw, 80px)/1.14 var(--display);
+  letter-spacing: -0.042em;
+  word-spacing: 0.03em;
+  text-wrap: balance;
+}
+.macCopy h1 span {
+  color: var(--accent);
+}
+.macCopy p {
+  margin: 18px auto 0;
+  color: var(--muted);
+  font-size: clamp(16px, 1.24vw, 20px);
+  text-wrap: balance;
+  letter-spacing: -0.017em;
+}
+.macIntro .heroActions {
+  position: relative;
+  justify-content: center;
+  margin: 27px auto clamp(40px, 6.3svh, 74px);
+}
+.macIntro button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+.macBody {
+  position: relative;
+  margin: auto;
+  width: var(--case);
+  aspect-ratio: 1/1.31;
+  container-type: inline-size;
+  perspective: calc(var(--case) * 1.6);
+  perspective-origin: 50% 0;
+  pointer-events: none;
+  user-select: none;
+}
+.macLid {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  aspect-ratio: 1.6;
+  transform-origin: top;
+  border-radius: 3.1cqw;
+  padding: 1.45cqw 1.45cqw 2.5cqw;
+  background: #030303;
+  box-shadow:
+    inset 0 0 0 0.22cqw #dbdbda,
+    inset 0 0 0 0.51cqw #5d5d5d,
+    0 0 0 0.11cqw #181513,
+    0 2cqw 5cqw #281d121c,
+    0 0.6cqw 1.2cqw #281d1217;
+}
+.macLid::after {
+  content: '';
+  position: absolute;
+  inset: 1.35cqw 45% auto;
+  height: 1.45cqw;
+  background: #030303;
+  border-radius: 0 0 0.75cqw 0.75cqw;
+}
+.macLid .hero {
+  width: 100%;
+  height: 100%;
+  border-radius: 1.8cqw;
+  background: radial-gradient(ellipse at 87% 72%, #ffe5ce, transparent 59%), #fffdf9;
+}
+.macLid .hero .sky {
+  opacity: 1;
+}
+.macLid .sky .planet {
+  inset: 0 -7% 0 auto;
+  width: 63%;
+  background: none;
+  height: 100%;
+}
+.macLid .globeHost canvas,
+.macLid .staticGlobe {
+  filter: none;
+}
+.macLid .stars {
+  opacity: 0.4;
+}
+.macLid .stars i {
+  background: #d5611e;
+  box-shadow: none;
+}
+.macContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  height: 100%;
+  padding: 5% 6%;
+  text-align: left;
+}
+.macBrand {
+  display: flex;
+  gap: 1cqw;
+  align-items: center;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+  font-size: 2.4cqw;
+}
+.macBrand img {
+  width: 3.6cqw;
+}
+.macContent h2 {
+  font: 770 6.4cqw/1.1 var(--display);
+  letter-spacing: -0.05em;
+}
+.macContent .wordSlot {
+  display: block;
+  width: fit-content;
+}
+.macContent .wordTrack span {
+  text-align: left;
+  padding: 0;
+}
+.macStats,
+.macStats span {
+  display: flex;
+  gap: 1cqw;
+  align-items: baseline;
+  font-size: 2.2cqw;
+  color: var(--soft);
+}
+.macStats span + span {
+  border-left: 0.12cqw solid #1f1b1933;
+  margin-left: 1.2cqw;
+  padding-left: 2.2cqw;
+}
+.macStats b {
+  font-size: 2.8cqw;
+  color: var(--ink);
+  letter-spacing: -0.045em;
+}
+.macDeck {
+  position: absolute;
+  width: 100%;
+  top: 35cqw;
+  height: 66cqw;
+  overflow: hidden;
+  border-radius: 2.6cqw;
+  background: linear-gradient(115deg, #e6e6e7, #c0c1c4 47%, #dadadc);
+  box-shadow:
+    inset 0 0 0 0.2cqw #99999c,
+    0 0.45cqw 0 #98989a,
+    0 1.5cqw 4cqw #261d161c;
+}
+.macHinge {
+  width: 82%;
+  height: 3.1cqw;
+  background: #090909;
+  margin: auto;
+  border-radius: 0 0 0.8cqw 0.8cqw;
+}
+.macKeys {
+  display: flex;
+  justify-content: space-between;
+  margin: 2.5cqw 1.6cqw 0;
+}
+.macSpeaker {
+  width: 5.7cqw;
+  background: radial-gradient(#171513 0.1cqw, transparent 0.13cqw) 0 0/0.42cqw 0.42cqw;
+}
+.macKeypad {
+  width: 82cqw;
+  padding: 0.65cqw;
+  background: #070707;
+  border-radius: 1.35cqw;
+  display: grid;
+  gap: 0.48cqw;
+}
+.macKeyRow {
+  display: flex;
+  gap: 0.48cqw;
+  height: 5.4cqw;
+}
+.macKeyRow span {
+  display: grid;
+  place-content: center;
+  place-items: center;
+  flex: 1;
+  border-radius: 0.65cqw;
+  background: #171616;
+  box-shadow:
+    inset 0 0.13cqw 0.09cqw #ffffff36,
+    inset 0 0 0.27cqw 0.07cqw #ffffff26;
+  font:
+    500 1.45cqw/1.1 'Inter Variable',
+    sans-serif;
+  color: #f5f1ed;
+}
+.macKeyRow .wideKey {
+  font-size: 1.05cqw;
+  flex: 1.6;
+}
+.macKeyRow:first-child .wideKey {
+  flex: 1.3;
+}
+.macKeyRow:first-child {
+  height: 4.4cqw;
+}
+.macKeyRow svg {
+  width: 1.7cqw;
+  height: 1.7cqw;
+}
+.macKeyRow small {
+  font-size: 0.82cqw;
+  margin-top: 0.32cqw;
+}
+.macKeyRow:last-child span:nth-child(5) {
+  flex: 5.7;
+}
+.macKeyRow:last-child span:nth-child(9) {
+  flex: 1;
+  white-space: pre-line;
+  font-size: 0.83cqw;
+}
+.macTrackpad {
+  margin: 1.3cqw auto 0;
+  width: 42%;
+  height: 21cqw;
+  border-radius: 1.4cqw;
+  box-shadow:
+    inset 0 0 0.2cqw 0.14cqw #342f2999,
+    0 0.12cqw 0.08cqw #ffffff77;
+}
+.macLip {
+  position: absolute;
+  bottom: 0;
+  left: 42%;
+  width: 16%;
+  height: 0.95cqw;
+  background: #45413e;
+  border-radius: 1cqw 1cqw 0 0;
+}
+@media (max-width: 760px) {
+  .macIntro {
+    --case: 72vw;
+    padding-block: clamp(40px, 7svh, 70px) 36px;
+  }
+  .macBody {
+    aspect-ratio: 1/1.07;
+  }
+  .macStats span,
+  .macBrand {
+    font-size: 2.95cqw;
+  }
+  .macStats b {
+    font-size: 3.45cqw;
+  }
+  .macCopy h1 {
+    font-size: clamp(36px, 10.8vw, 60px);
+    max-width: 13em;
+    margin: auto;
+  }
+  .macCopy p {
+    font-size: 16px;
+    max-width: 30em;
+    line-height: 1.55;
+  }
+  .macIntro .heroActions {
+    margin: 24px auto 44px;
+  }
+}
+@media (max-width: 360px) {
+  .macIntro .heroActions button {
+    gap: 4px;
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .macBody {
+    width: min(92vw, 920px);
+    aspect-ratio: 1.6;
+    perspective: none;
+  }
+  .macDeck {
+    display: none;
+  }
+  .macIntro .macLid,
+  .macIntro .macCopy {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
